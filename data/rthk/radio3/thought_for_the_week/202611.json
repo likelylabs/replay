@@ -1,6 +1,11 @@
 {
  "episodes": [
   {
+   "date": "2026-11-29",
+   "id": "1142624",
+   "title": "Thought for the Week"
+  },
+  {
    "date": "2026-11-22",
    "id": "1141212",
    "parts": [
@@ -33,5 +38,5 @@
    "title": "Thought for the Week"
   }
  ],
- "fetchedAt": "2026-11-28"
+ "fetchedAt": "2026-11-29"
 }

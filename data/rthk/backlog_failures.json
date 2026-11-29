@@ -1,8 +1,8 @@
 {
  "radio3/backchat/202601": {
-  "failures": 2,
+  "failures": 3,
   "first_failed": "2026-11-21",
-  "last_failed": "2026-11-22",
-  "retry_after": "2026-11-29"
+  "last_failed": "2026-11-29",
+  "retry_after": "2026-12-29"
  }
 }

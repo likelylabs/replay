@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-11-29",
+   "id": "1142659",
+   "parts": [
+    "足本 Full (HKT 06:04 - 07:00)"
+   ],
+   "title": "Beautiful Sunday(與一、二、五台聯播)"
+  },
+  {
    "date": "2026-11-22",
    "id": "1141245",
    "parts": [
@@ -33,5 +41,5 @@
    "title": "Beautiful Sunday(與一、二、五台聯播)"
   }
  ],
- "fetchedAt": "2026-11-28"
+ "fetchedAt": "2026-11-29"
 }
