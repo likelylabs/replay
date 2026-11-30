@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-11-29",
+   "id": "1141918",
+   "parts": [
+    "足本 Full (HKT 12:05 - 13:00)"
+   ],
+   "title": "Church Service from All Saints Cathedral, Kowloon"
+  },
+  {
    "date": "2026-11-22",
    "id": "1139098",
    "parts": [
@@ -33,5 +41,5 @@
    "title": "Studio broadcast from the German Speaking Evangelical Lutheran Congregation of Hong Kong"
   }
  ],
- "fetchedAt": "2026-11-29"
+ "fetchedAt": "2026-11-30"
 }

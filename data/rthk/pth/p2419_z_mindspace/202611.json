@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-11-29",
+   "id": "1127959",
+   "parts": [
+    "足本 Full (HKT 21:05 - 22:00)"
+   ],
+   "title": "EP9: Healthy Body- Healthy Mind"
+  },
+  {
    "date": "2026-11-22",
    "id": "1127958",
    "parts": [
@@ -33,5 +41,5 @@
    "title": "EP5: Finding Your Voice by Exploring Creativity"
   }
  ],
- "fetchedAt": "2026-11-29"
+ "fetchedAt": "2026-11-30"
 }

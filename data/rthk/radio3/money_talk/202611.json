@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-11-30",
+   "id": "1142764",
+   "parts": [
+    "足本 Full (HKT 08:03 - 09:00)"
+   ],
+   "title": "Money Talk"
+  },
+  {
    "date": "2026-11-27",
    "id": "1142267",
    "parts": [
@@ -221,5 +229,5 @@
    "title": "Money Talk"
   }
  ],
- "fetchedAt": "2026-11-29"
+ "fetchedAt": "2026-11-30"
 }

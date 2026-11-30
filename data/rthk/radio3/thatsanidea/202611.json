@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-11-29",
+   "id": "1142634",
+   "parts": [
+    "足本 Full (HKT 18:45 - 19:00)"
+   ],
+   "title": "That's an Idea!"
+  },
+  {
    "date": "2026-11-22",
    "id": "1141220",
    "parts": [
@@ -33,5 +41,5 @@
    "title": "That's an Idea!"
   }
  ],
- "fetchedAt": "2026-11-29"
+ "fetchedAt": "2026-11-30"
 }

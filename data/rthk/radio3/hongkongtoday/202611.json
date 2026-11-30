@@ -1,6 +1,31 @@
 {
  "episodes": [
   {
+   "date": "2026-11-30",
+   "id": "1142763",
+   "parts": [
+    "足本 Full (HKT 06:30 - 08:00)",
+    "第一部份 Part 1 (HKT 06:30 - 07:00)",
+    "第二部份 Part 2 (HKT 07:00 - 08:00)",
+    "Shenzhou-23 returns to earth in successful landing",
+    "Urgent probe into Tuen Mun scaffolding net fire",
+    "Insurers Prudential, FWD report data breaches",
+    "DAB calls for cyber-security and fraud risk scrutiny",
+    "FS stresses collaboration in tech, innovation",
+    "'Over 1k tests done ahead of full opening of bypass'",
+    "700-plus Interpol delegates in HK for general assembly",
+    "Drug formulary 'sets framework for future additions'",
+    "Cancer centre for Kowloon East network set to open",
+    "Plastic Ocean body makes most of Operation Santa Claus",
+    "Female panda from Sichuan arrives in Belgium",
+    "Far-right looking strong in Spanish elections",
+    "Greece dealing with 'the most difficult' migrant influx",
+    "Israeli leadership talks end without a deal",
+    "Arsenal strike late to rescue draw against City"
+   ],
+   "title": "Monday"
+  },
+  {
    "date": "2026-11-27",
    "id": "1142266",
    "parts": [
@@ -502,5 +527,5 @@
    "title": "Monday"
   }
  ],
- "fetchedAt": "2026-11-29"
+ "fetchedAt": "2026-11-30"
 }

@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-11-29",
+   "id": "1142633",
+   "parts": [
+    "足本 Full (HKT 18:15 - 18:50)"
+   ],
+   "title": "Hong Kong Heritage"
+  },
+  {
    "date": "2026-11-28",
    "id": "1142488",
    "parts": [
@@ -70,5 +78,5 @@
    "title": "Hong Kong Heritage (repeat) – Haider Kikabhoy & Colin Aitchison"
   }
  ],
- "fetchedAt": "2026-11-29"
+ "fetchedAt": "2026-11-30"
 }

@@ -4,7 +4,9 @@
    "date": "2026-11-29",
    "id": "1142622",
    "parts": [
-    "第一部份 Part 1 (HKT 07:00 - 07:15)"
+    "足本 Full (HKT 07:00 - 08:15)",
+    "第一部份 Part 1 (HKT 07:00 - 07:15)",
+    "第二部份 Part 2 (HKT 08:00 - 08:15)"
    ],
    "title": "RTHK News"
   },
@@ -49,5 +51,5 @@
    "title": "RTHK News"
   }
  ],
- "fetchedAt": "2026-11-29"
+ "fetchedAt": "2026-11-30"
 }
