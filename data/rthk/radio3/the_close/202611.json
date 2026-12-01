@@ -1,6 +1,17 @@
 {
  "episodes": [
   {
+   "date": "2026-11-30",
+   "id": "1142770",
+   "parts": [
+    "足本 Full (HKT 17:05 - 18:00)",
+    "Business and Market Discussion - Richard Harris and Tak Lo",
+    "Startup Spotlight - Patrick \"Kiko\" Mabilog",
+    "Andrew Barclay - Ensuring bank accounts stay unfrozen"
+   ],
+   "title": "The Close"
+  },
+  {
    "date": "2026-11-27",
    "id": "1142273",
    "parts": [
@@ -8,6 +19,17 @@
     "Business and Market Discussion",
     "Trends in Consumer Credit - Weihan Sun",
     "SME World Series - Andrew Cox"
+   ],
+   "title": "The Close"
+  },
+  {
+   "date": "2026-11-26",
+   "id": "1142059",
+   "parts": [
+    "足本 Full (HKT 17:00 - 18:00)",
+    "Business and Market Discussion - Richard Harris and Tak Lo",
+    "Business of Wellness - Sonia Samtani",
+    "Business of Sport"
    ],
    "title": "The Close"
   },
@@ -211,5 +233,5 @@
    "title": "The Close"
   }
  ],
- "fetchedAt": "2026-11-30"
+ "fetchedAt": "2026-12-01"
 }

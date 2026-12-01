@@ -1,6 +1,18 @@
 {
  "episodes": [
   {
+   "date": "2026-11-30",
+   "id": "1142765",
+   "parts": [
+    "足本 Full (HKT 09:05 - 10:00)",
+    "Producer Responsibility Scheme on EV Batteries",
+    "South Korea exam cheating scandal",
+    "Elderly Smoking Cessation Promotion Project",
+    "Support scheme for kidney disease patients"
+   ],
+   "title": "Producer Responsibility Scheme on EV Batteries / South Korea exam cheating scandal / Elderly Smoking Cessation Promotion Project / Support scheme for kidney disease patients"
+  },
+  {
    "date": "2026-11-27",
    "id": "1142268",
    "parts": [
@@ -233,5 +245,5 @@
    "title": "Wang Fuk Court fire report / The fifth plenary session of the 20th Central Committee of the Communist Party of China / Being Human Festival"
   }
  ],
- "fetchedAt": "2026-11-30"
+ "fetchedAt": "2026-12-01"
 }

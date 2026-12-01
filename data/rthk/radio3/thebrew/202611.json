@@ -1,6 +1,19 @@
 {
  "episodes": [
   {
+   "date": "2026-11-30",
+   "id": "1142767",
+   "parts": [
+    "足本 Full (HKT 12:05 - 14:00)",
+    "第一部份 Part 1 (HKT 12:05 - 13:00)",
+    "第二部份 Part 2 (HKT 13:15 - 14:00)",
+    "Tim Huxley - F1",
+    "Robbie McRobbie - The latest from Kai Tak Sports Park",
+    "Neil Runcieman - The latest from Vietnam"
+   ],
+   "title": "Tim Huxley - F1 / Robbie McRobbie - The latest from Kai Tak Sports Park / Neil Runcieman - The latest from Vietnam"
+  },
+  {
    "date": "2026-11-27",
    "id": "1142270",
    "parts": [
@@ -242,5 +255,5 @@
    "title": "Robbie McRobbie - Live from the Kai Tak Sports Park / Neil Runcieman - Vietnam report"
   }
  ],
- "fetchedAt": "2026-11-30"
+ "fetchedAt": "2026-12-01"
 }

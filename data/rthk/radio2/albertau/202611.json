@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-11-30",
+   "id": "1142757",
+   "parts": [
+    "足本 Full (HKT 19:00 - 20:00)"
+   ],
+   "title": "Albert Au 區瑞強"
+  },
+  {
    "date": "2026-11-27",
    "id": "1142260",
    "parts": [
@@ -161,5 +169,5 @@
    "title": "Albert Au 區瑞強"
   }
  ],
- "fetchedAt": "2026-11-30"
+ "fetchedAt": "2026-12-01"
 }
