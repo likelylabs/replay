@@ -1,6 +1,17 @@
 {
  "episodes": [
   {
+   "date": "2026-12-02",
+   "id": "1143243",
+   "parts": [
+    "足本 Full (HKT 09:05 - 10:00)",
+    "Government announced new cybersecurity measures",
+    "CUHK study on how diabetes reshapes aging brain",
+    "AI tool helps teachers identify student mental health issues"
+   ],
+   "title": "Government announced new cybersecurity measures / CUHK study on how diabetes reshapes aging brain / AI tool helps teachers identify student mental health issues"
+  },
+  {
    "date": "2026-12-01",
    "id": "1143011",
    "parts": [
@@ -9,5 +20,5 @@
    "title": "US new tariffs / CityU study on fructose and cancer / EdUHK develops health coach mobile app"
   }
  ],
- "fetchedAt": "2026-12-01"
+ "fetchedAt": "2026-12-02"
 }

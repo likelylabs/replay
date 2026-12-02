@@ -1,4 +1,27 @@
 {
- "episodes": [],
- "fetchedAt": "2026-12-01"
+ "episodes": [
+  {
+   "date": "2026-12-02",
+   "id": "1143248",
+   "parts": [
+    "足本 Full (HKT 17:05 - 18:00)",
+    "Business and Markets Discussion",
+    "Wenting Shen - Retirement Planning Trends 2026",
+    "Paul Moody - AI's Impact on the Financial Industry"
+   ],
+   "title": "The Close"
+  },
+  {
+   "date": "2026-12-01",
+   "id": "1143016",
+   "parts": [
+    "足本 Full (HKT 17:05 - 18:00)",
+    "Business and Market Discussion - Peter Guy and Xiaolin Chen",
+    "Kate Orff - Landscape Architecture",
+    "Bruno Melles - AI and Energy Infrastructure"
+   ],
+   "title": "The Close"
+  }
+ ],
+ "fetchedAt": "2026-12-02"
 }

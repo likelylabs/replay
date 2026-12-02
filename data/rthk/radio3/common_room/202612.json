@@ -1,4 +1,21 @@
 {
- "episodes": [],
- "fetchedAt": "2026-12-01"
+ "episodes": [
+  {
+   "date": "2026-12-02",
+   "id": "1143251",
+   "parts": [
+    "足本 Full (HKT 21:05 - 22:00)"
+   ],
+   "title": "Power Up Your English 4.0 - \"Beat around the bush\""
+  },
+  {
+   "date": "2026-12-01",
+   "id": "1143019",
+   "parts": [
+    "足本 Full (HKT 21:05 - 22:00)"
+   ],
+   "title": "Special Open Space - “We Write ‧ We Sing” Music Competition"
+  }
+ ],
+ "fetchedAt": "2026-12-02"
 }

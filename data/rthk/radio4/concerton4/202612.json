@@ -1,4 +1,25 @@
 {
- "episodes": [],
- "fetchedAt": "2026-12-01"
+ "episodes": [
+  {
+   "date": "2026-12-02",
+   "id": "1132204",
+   "parts": [
+    "足本 Full (HKT 20:05 - 22:00)",
+    "第一部份 Part 1 (HKT 20:05 - 21:00)",
+    "第二部份 Part 2 (HKT 21:00 - 22:00)"
+   ],
+   "title": "Remembering Herbert Blomstedt: Concerts in Stockholm (1979) and Leipzig (2020)"
+  },
+  {
+   "date": "2026-12-01",
+   "id": "1132199",
+   "parts": [
+    "足本 Full (HKT 20:05 - 22:00)",
+    "第一部份 Part 1 (HKT 20:05 - 21:00)",
+    "第二部份 Part 2 (HKT 21:00 - 22:00)"
+   ],
+   "title": "String Quartet Biennale at the Philharmonie de Paris: Quatuor Ébène and Belcea Quartet (Concert 1)"
+  }
+ ],
+ "fetchedAt": "2026-12-02"
 }

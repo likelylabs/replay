@@ -1,4 +1,21 @@
 {
- "episodes": [],
- "fetchedAt": "2026-12-01"
+ "episodes": [
+  {
+   "date": "2026-12-02",
+   "id": "1143260",
+   "parts": [
+    "足本 Full (HKT 19:05 - 20:00)"
+   ],
+   "title": "Simply Classical 就是古典"
+  },
+  {
+   "date": "2026-12-01",
+   "id": "1143026",
+   "parts": [
+    "足本 Full (HKT 19:05 - 20:00)"
+   ],
+   "title": "Simply Classical 就是古典"
+  }
+ ],
+ "fetchedAt": "2026-12-02"
 }

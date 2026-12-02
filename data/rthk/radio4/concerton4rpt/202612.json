@@ -1,13 +1,25 @@
 {
  "episodes": [
   {
+   "date": "2026-12-02",
+   "id": "1130843",
+   "parts": [
+    "足本 Full (HKT 15:00 - 17:00)",
+    "第一部份 Part 1 (HKT 15:00 - 16:00)",
+    "第二部份 Part 2 (HKT 16:05 - 17:00)"
+   ],
+   "title": "Musikkollegium Winterthur: Nights in the Gardens of Spain"
+  },
+  {
    "date": "2026-12-01",
    "id": "1130700",
    "parts": [
-    "第一部份 Part 1 (HKT 15:00 - 16:00)"
+    "足本 Full (HKT 15:00 - 17:00)",
+    "第一部份 Part 1 (HKT 15:00 - 16:00)",
+    "第二部份 Part 2 (HKT 16:05 - 17:00)"
    ],
    "title": "Giovanni Sollima Plays Bach"
   }
  ],
- "fetchedAt": "2026-12-01"
+ "fetchedAt": "2026-12-02"
 }

@@ -1,6 +1,32 @@
 {
  "episodes": [
   {
+   "date": "2026-12-02",
+   "id": "1143241",
+   "parts": [
+    "足本 Full (HKT 06:30 - 08:00)",
+    "第一部份 Part 1 (HKT 06:30 - 07:00)",
+    "第二部份 Part 2 (HKT 07:00 - 08:00)",
+    "Xi, Kim highlight cooperation in talks in Beijing",
+    "AI cyber scans being mulled for high-risk institutions",
+    "Shue Yan University hit by cyberattacks",
+    "Health Bureau restores Gleneagles' eHealth connection",
+    "Tougher laws mooted over dog control, animal cruelty",
+    "New system helps track crime proceeds: Interpol",
+    "HK committed to good governance: CE",
+    "'Reunification cannot be stopped'",
+    "Retail sales edge up for 18th consecutive month",
+    "Jockey Club unveils Sha Tin racing tourism facility",
+    "'Trump's tariffs will spark infation'",
+    "Chinese cuisine spices Unesco intangible culture list",
+    "US accuses Israel of war crimes in Lebanon",
+    "Nvidia chief Huang testifies before US lawmakers",
+    "Tributes for actor Michael Caine, who dies at 93",
+    "Wilcox leaves director of football role at United"
+   ],
+   "title": "Ben Tse and Todd Harding"
+  },
+  {
    "date": "2026-12-01",
    "id": "1143009",
    "parts": [
@@ -25,5 +51,5 @@
    "title": "Tuesday"
   }
  ],
- "fetchedAt": "2026-12-01"
+ "fetchedAt": "2026-12-02"
 }
