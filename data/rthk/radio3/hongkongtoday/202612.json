@@ -1,6 +1,31 @@
 {
  "episodes": [
   {
+   "date": "2026-12-03",
+   "id": "1143446",
+   "parts": [
+    "足本 Full (HKT 06:30 - 08:00)",
+    "第一部份 Part 1 (HKT 06:30 - 07:00)",
+    "第二部份 Part 2 (HKT 07:00 - 08:00)",
+    "Octopus says breach involved 600,000 FPS records",
+    "Sun Life latest insurer to suffer cyberattack",
+    "Privacy watchdog consults Legco on data breach rules",
+    "Data-leak clinics given four weeks to submit report",
+    "Data leakage a global problem, expert says",
+    "Authorities vow swift response to FEHD leave abuse",
+    "Tougher civil service discipline rules to take effect",
+    "More Wang Fuk Court residents retrieve belongings",
+    "DAB urges closer collaboration to weed out blackspots",
+    "Bright meteor over Hong Kong a 'fireball'",
+    "President Xi holds 'fruitful talks' with Kim",
+    "Mainland acts on 'vulgar' micro-dramas",
+    "Many feared dead on migrant boat",
+    "UAE pulls out of Sudan peace broker group",
+    "City beat Leeds to end winless streak"
+   ],
+   "title": "Thursday"
+  },
+  {
    "date": "2026-12-02",
    "id": "1143241",
    "parts": [
@@ -24,7 +49,7 @@
     "Tributes for actor Michael Caine, who dies at 93",
     "Wilcox leaves director of football role at United"
    ],
-   "title": "Ben Tse and Todd Harding"
+   "title": "Wednesday"
   },
   {
    "date": "2026-12-01",
@@ -51,5 +76,5 @@
    "title": "Tuesday"
   }
  ],
- "fetchedAt": "2026-12-02"
+ "fetchedAt": "2026-12-04"
 }

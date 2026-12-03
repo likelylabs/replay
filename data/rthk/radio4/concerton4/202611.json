@@ -234,11 +234,6 @@
   {
    "date": "2026-11-03",
    "id": "1128961",
-   "parts": [
-    "足本 Full (HKT 20:05 - 22:00)",
-    "第一部份 Part 1 (HKT 20:05 - 21:00)",
-    "第二部份 Part 2 (HKT 21:00 - 22:00)"
-   ],
    "title": "Wigmore Hall 125th Anniversary Festival: Angela Hewitt"
   },
   {
@@ -247,5 +242,5 @@
    "title": "Renaud Capuçon at 50: An Anniversary Celebration"
   }
  ],
- "fetchedAt": "2026-12-02"
+ "fetchedAt": "2026-12-04"
 }

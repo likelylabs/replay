@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-03",
+   "id": "1143456",
+   "parts": [
+    "足本 Full (HKT 21:05 - 22:00)"
+   ],
+   "title": "Special Open Space - \"SOW Your Discovery\" Multimodal Composition Contest (Primary)"
+  },
+  {
    "date": "2026-12-02",
    "id": "1143251",
    "parts": [
@@ -17,5 +25,5 @@
    "title": "Special Open Space - “We Write ‧ We Sing” Music Competition"
   }
  ],
- "fetchedAt": "2026-12-02"
+ "fetchedAt": "2026-12-04"
 }

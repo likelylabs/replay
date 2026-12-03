@@ -1,6 +1,18 @@
 {
  "episodes": [
   {
+   "date": "2026-12-03",
+   "id": "1143448",
+   "parts": [
+    "足本 Full (HKT 09:05 - 10:00)",
+    "LingU professor's participation in space project",
+    "Sparrow census 2026",
+    "Kowloon East Oncology Centre opens",
+    "Right wing parties win Spain's election"
+   ],
+   "title": "LingU professor's participation in space project / Sparrow census 2026 / Kowloon East Oncology Centre opens / Right wing parties win Spain's election"
+  },
+  {
    "date": "2026-12-02",
    "id": "1143243",
    "parts": [
@@ -20,5 +32,5 @@
    "title": "US new tariffs / CityU study on fructose and cancer / EdUHK develops health coach mobile app"
   }
  ],
- "fetchedAt": "2026-12-02"
+ "fetchedAt": "2026-12-04"
 }

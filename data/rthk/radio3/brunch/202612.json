@@ -1,6 +1,18 @@
 {
  "episodes": [
   {
+   "date": "2026-12-03",
+   "id": "1143449",
+   "parts": [
+    "足本 Full (HKT 10:05 - 12:00)",
+    "第一部份 Part 1 (HKT 10:05 - 11:00)",
+    "第二部份 Part 2 (HKT 11:05 - 12:00)",
+    "Chow Yiu Fai - Cantopop lyricist",
+    "Raphael Blet - The Bright Side"
+   ],
+   "title": "Chow Yiu Fai - Cantopop lyricist / Raphael Blet - The Bright Side"
+  },
+  {
    "date": "2026-12-02",
    "id": "1143244",
    "parts": [
@@ -25,5 +37,5 @@
    "title": "Chris Wan Feng - All things art and culture in Hong Kong / Raphael Blet - The Bright Side"
   }
  ],
- "fetchedAt": "2026-12-02"
+ "fetchedAt": "2026-12-04"
 }
