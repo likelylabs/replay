@@ -1,6 +1,34 @@
 {
  "episodes": [
   {
+   "date": "2026-12-04",
+   "id": "1143648",
+   "parts": [
+    "足本 Full (HKT 06:30 - 08:00)",
+    "第一部份 Part 1 (HKT 06:30 - 07:00)",
+    "第二部份 Part 2 (HKT 07:00 - 08:00)",
+    "Interpol assembly closes in Hong Kong with action call",
+    "Seven arrested over Hung Hom rolexes theft",
+    "FEHD director vows to pursue leave abuse cases",
+    "Hong Kong swelters in hottest December day ever",
+    "Probe ordered after concertgoers' shoes turn green",
+    "HK to attract promising sectors with incentives: CE",
+    "'Sleep disorder a potential early sign of dementia'",
+    "DAB urges more education on proper pet ownership",
+    "Device on space station detects greenhouse gases",
+    "Huang admits Nvidia chips were being smuggled",
+    "Indonesia to launch smart cities with China's help",
+    "Nepal declares dead thousands missing after floods",
+    "EU accuses Meta of failing to protect against scam ads",
+    "Europe joins call to boost security against AI threats",
+    "Indian parliament approves bill to expand boundaries",
+    "UN says 'strongest-ever' El Nino may last well into 2027",
+    "Bread-covered Harbin Christmas tree is for the birds",
+    "Kitchee and Tai Po out of ACL League Two"
+   ],
+   "title": "Friday"
+  },
+  {
    "date": "2026-12-03",
    "id": "1143446",
    "parts": [
@@ -76,5 +104,5 @@
    "title": "Tuesday"
   }
  ],
- "fetchedAt": "2026-12-04"
+ "fetchedAt": "2026-12-05"
 }

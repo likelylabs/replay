@@ -1,6 +1,17 @@
 {
  "episodes": [
   {
+   "date": "2026-12-04",
+   "id": "1143655",
+   "parts": [
+    "足本 Full (HKT 17:05 - 18:00)",
+    "Business and Markets Discussion",
+    "Justin Jimenez - Investing For Retirement",
+    "John Keane - Leading With Mindset"
+   ],
+   "title": "The Close"
+  },
+  {
    "date": "2026-12-03",
    "id": "1143453",
    "parts": [
@@ -34,5 +45,5 @@
    "title": "The Close"
   }
  ],
- "fetchedAt": "2026-12-04"
+ "fetchedAt": "2026-12-05"
 }

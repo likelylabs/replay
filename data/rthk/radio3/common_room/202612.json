@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-04",
+   "id": "1143658",
+   "parts": [
+    "足本 Full (HKT 21:05 - 22:00)"
+   ],
+   "title": "Sportsfix- Wong Tsz-ho"
+  },
+  {
    "date": "2026-12-03",
    "id": "1143456",
    "parts": [
@@ -25,5 +33,5 @@
    "title": "Special Open Space - “We Write ‧ We Sing” Music Competition"
   }
  ],
- "fetchedAt": "2026-12-04"
+ "fetchedAt": "2026-12-05"
 }

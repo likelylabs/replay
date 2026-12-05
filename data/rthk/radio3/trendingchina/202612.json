@@ -1,4 +1,13 @@
 {
- "episodes": [],
- "fetchedAt": "2026-12-04"
+ "episodes": [
+  {
+   "date": "2026-12-05",
+   "id": "1143771",
+   "parts": [
+    "足本 Full (HKT 08:30 - 09:00)"
+   ],
+   "title": "Popular winter destinations on the Chinese mainland"
+  }
+ ],
+ "fetchedAt": "2026-12-05"
 }

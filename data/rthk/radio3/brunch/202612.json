@@ -1,6 +1,20 @@
 {
  "episodes": [
   {
+   "date": "2026-12-04",
+   "id": "1143651",
+   "parts": [
+    "足本 Full (HKT 10:05 - 12:00)",
+    "第一部份 Part 1 (HKT 10:05 - 11:00)",
+    "第二部份 Part 2 (HKT 11:05 - 12:00)",
+    "Operation Santa Claus",
+    "Andy Wong - White Christmas Street Fair",
+    "Clare Pemberton - Ember Wellness",
+    "The Bright Side - Raphael Blet"
+   ],
+   "title": "Operation Santa Claus /  Andy Wong - White Christmas Street Fair / Clare Pemberton - Ember Wellness / The Bright Side - Raphael Blet"
+  },
+  {
    "date": "2026-12-03",
    "id": "1143449",
    "parts": [
@@ -37,5 +51,5 @@
    "title": "Chris Wan Feng - All things art and culture in Hong Kong / Raphael Blet - The Bright Side"
   }
  ],
- "fetchedAt": "2026-12-04"
+ "fetchedAt": "2026-12-05"
 }

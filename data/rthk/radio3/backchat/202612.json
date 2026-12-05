@@ -1,6 +1,17 @@
 {
  "episodes": [
   {
+   "date": "2026-12-04",
+   "id": "1143650",
+   "parts": [
+    "足本 Full (HKT 09:05 - 10:00)",
+    "Community Drug Formulary",
+    "DPRK top leader Kim Jong Un's first state visit to China",
+    "Film legend Michael Caine passed way"
+   ],
+   "title": "Community Drug Formulary / DPRK top leader Kim Jong Un's first state visit to China / Film legend Michael Caine passed way"
+  },
+  {
    "date": "2026-12-03",
    "id": "1143448",
    "parts": [
@@ -32,5 +43,5 @@
    "title": "US new tariffs / CityU study on fructose and cancer / EdUHK develops health coach mobile app"
   }
  ],
- "fetchedAt": "2026-12-04"
+ "fetchedAt": "2026-12-05"
 }
