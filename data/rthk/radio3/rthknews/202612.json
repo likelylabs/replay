@@ -1,4 +1,13 @@
 {
- "episodes": [],
- "fetchedAt": "2026-12-05"
+ "episodes": [
+  {
+   "date": "2026-12-06",
+   "id": "1143990",
+   "parts": [
+    "第一部份 Part 1 (HKT 07:00 - 07:15)"
+   ],
+   "title": "RTHK News"
+  }
+ ],
+ "fetchedAt": "2026-12-06"
 }

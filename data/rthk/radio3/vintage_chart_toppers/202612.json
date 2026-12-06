@@ -1,4 +1,10 @@
 {
- "episodes": [],
- "fetchedAt": "2026-12-05"
+ "episodes": [
+  {
+   "date": "2026-12-06",
+   "id": "1143901",
+   "title": "Clodhopper"
+  }
+ ],
+ "fetchedAt": "2026-12-06"
 }

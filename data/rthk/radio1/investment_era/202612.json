@@ -1,4 +1,15 @@
 {
- "episodes": [],
- "fetchedAt": "2026-12-05"
+ "episodes": [
+  {
+   "date": "2026-12-05",
+   "id": "1143850",
+   "parts": [
+    "1. Kidult Economy 「大細路經濟」",
+    "2. 一周市況總結",
+    "3. 2027年香港樓市走勢解析和展望"
+   ],
+   "title": "Kidult Economy 「大細路經濟」"
+  }
+ ],
+ "fetchedAt": "2026-12-06"
 }
