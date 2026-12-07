@@ -1,6 +1,29 @@
 {
  "episodes": [
   {
+   "date": "2026-12-07",
+   "id": "1144114",
+   "parts": [
+    "足本 Full (HKT 06:30 - 08:00)",
+    "第一部份 Part 1 (HKT 06:30 - 07:00)",
+    "第二部份 Part 2 (HKT 07:00 - 08:00)",
+    "Central Kowloon Bypass opens to traffic",
+    "Minister orders close watch on Route 6 rush hour",
+    "Manulife data breach may hit 75,000 individuals",
+    "Hundreds of SMEs sign up for free AI security scans",
+    "FS to lead delegation to Xi'an, Chongqing and Chengdu",
+    "FEHD tightens approval system for union activities",
+    "30pc plastic bottle recycling an 'aggressive' target",
+    "Hiker dies after collapsing on Wilson Trail",
+    "'Middle-income squeezed on child support'",
+    "'Bloodsport' actor recalls behind-the-scenes moments",
+    "Operation Santa Clause aids One-Handed Mission",
+    "Pakistan says hostages freed after mine attack",
+    "Iranian women thrilled by motorcycle licenses"
+   ],
+   "title": "Monday"
+  },
+  {
    "date": "2026-12-04",
    "id": "1143648",
    "parts": [
@@ -104,5 +127,5 @@
    "title": "Tuesday"
   }
  ],
- "fetchedAt": "2026-12-06"
+ "fetchedAt": "2026-12-07"
 }

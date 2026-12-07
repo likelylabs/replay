@@ -1,4 +1,16 @@
 {
- "episodes": [],
- "fetchedAt": "2026-12-06"
+ "episodes": [
+  {
+   "date": "2026-12-06",
+   "id": "1143159",
+   "parts": [
+    "足本 Full (HKT 14:05 - 17:00)",
+    "第一部份 Part 1 (HKT 14:05 - 15:00)",
+    "第二部份 Part 2 (HKT 15:00 - 16:00)",
+    "第三部份 Part 3 (HKT 16:00 - 17:00)"
+   ],
+   "title": "Mussorgsky: Boris Godunov 穆索斯基：鮑里斯 · 戈杜諾夫"
+  }
+ ],
+ "fetchedAt": "2026-12-07"
 }

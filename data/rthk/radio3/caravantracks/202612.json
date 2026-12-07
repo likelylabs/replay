@@ -1,4 +1,13 @@
 {
- "episodes": [],
- "fetchedAt": "2026-12-06"
+ "episodes": [
+  {
+   "date": "2026-12-06",
+   "id": "1143997",
+   "parts": [
+    "足本 Full (HKT 15:05 - 16:00)"
+   ],
+   "title": "Caravan Tracks"
+  }
+ ],
+ "fetchedAt": "2026-12-07"
 }
