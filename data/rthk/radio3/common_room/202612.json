@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-07",
+   "id": "1144124",
+   "parts": [
+    "足本 Full (HKT 21:05 - 22:00)"
+   ],
+   "title": "Savvy Earth Savers - Green Vigor"
+  },
+  {
    "date": "2026-12-04",
    "id": "1143658",
    "parts": [
@@ -33,5 +41,5 @@
    "title": "Special Open Space - “We Write ‧ We Sing” Music Competition"
   }
  ],
- "fetchedAt": "2026-12-07"
+ "fetchedAt": "2026-12-08"
 }

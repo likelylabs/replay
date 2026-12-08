@@ -1,6 +1,30 @@
 {
  "episodes": [
   {
+   "date": "2026-12-08",
+   "id": "1144364",
+   "parts": [
+    "足本 Full (HKT 09:05 - 10:00)",
+    "Proposals to tighten dog control measures",
+    "China enters UNDP's \"very high human development\" category",
+    "CUHK ordinance amendments",
+    "Yidan Prize Summit"
+   ],
+   "title": "Proposals to tighten dog control measures / China enters UNDP's \"very high human development\" category / CUHK ordinance amendments / Yidan Prize Summit"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "1144116",
+   "parts": [
+    "足本 Full (HKT 09:05 - 10:00)",
+    "PolyU launches programme for Uzbekistan officials",
+    "Auditor urges faster action on student loan defaults",
+    "Hottest recorded December day in HK",
+    "Productivity Council's AI and robotics summit"
+   ],
+   "title": "PolyU launches programme for Uzbekistan officials / Auditor urges faster action on student loan defaults / Hottest recorded December day in HK / Productivity Council's AI and robotics summit"
+  },
+  {
    "date": "2026-12-04",
    "id": "1143650",
    "parts": [
@@ -43,5 +67,5 @@
    "title": "US new tariffs / CityU study on fructose and cancer / EdUHK develops health coach mobile app"
   }
  ],
- "fetchedAt": "2026-12-07"
+ "fetchedAt": "2026-12-08"
 }

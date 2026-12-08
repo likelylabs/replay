@@ -1,6 +1,34 @@
 {
  "episodes": [
   {
+   "date": "2026-12-08",
+   "id": "1144362",
+   "parts": [
+    "足本 Full (HKT 06:30 - 08:00)",
+    "第一部份 Part 1 (HKT 06:30 - 07:00)",
+    "第二部份 Part 2 (HKT 07:00 - 08:00)",
+    "New bypass section 'diverts Kowloon East traffic'",
+    "Commuters all aboard with Central Kowloon Bypass rides",
+    "'Signage on new route needs improvement'",
+    "Booking fee mulled for Po Pin Chau",
+    "Ex-CUHK dean takes over Baptist University reins",
+    "Broadway Circuit cyberattack affects 30,000 members",
+    "Evaluation of drugs 'to go first tier with new centre'",
+    "'Task force can drive solar power development'",
+    "Think tank calls for solar power boost in NM",
+    "CE meets Luxembourg deputy prime minister",
+    "Police remove two cluster munition remnants",
+    "Politburo meeting highlights technological revolution",
+    "PLA flying high as Airshow China opens",
+    "PolyU's Uzbek project reflects role of cybersecurity",
+    "Researchers establish indicators for Muslim travel",
+    "Bolivia hospital raid fails to free crime boss",
+    "Brazil maps 'world's largest tropical marine forest'",
+    "Chelsea to host United in FA Cup third round"
+   ],
+   "title": "Tuesday"
+  },
+  {
    "date": "2026-12-07",
    "id": "1144114",
    "parts": [
@@ -19,7 +47,8 @@
     "'Bloodsport' actor recalls behind-the-scenes moments",
     "Operation Santa Clause aids One-Handed Mission",
     "Pakistan says hostages freed after mine attack",
-    "Iranian women thrilled by motorcycle licenses"
+    "Iranian women thrilled by motorcycle licenses",
+    "Sunderland trump Newcastle in derby clash"
    ],
    "title": "Monday"
   },
@@ -127,5 +156,5 @@
    "title": "Tuesday"
   }
  ],
- "fetchedAt": "2026-12-07"
+ "fetchedAt": "2026-12-08"
 }

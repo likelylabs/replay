@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-07",
+   "id": "1144122",
+   "parts": [
+    "足本 Full (HKT 18:00 - 18:35)"
+   ],
+   "title": "Newswrap"
+  },
+  {
    "date": "2026-12-04",
    "id": "1143656",
    "parts": [
@@ -33,5 +41,5 @@
    "title": "Newswrap"
   }
  ],
- "fetchedAt": "2026-12-07"
+ "fetchedAt": "2026-12-08"
 }

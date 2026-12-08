@@ -1,6 +1,30 @@
 {
  "episodes": [
   {
+   "date": "2026-12-08",
+   "id": "1144365",
+   "parts": [
+    "足本 Full (HKT 10:05 - 12:00)",
+    "第一部份 Part 1 (HKT 10:05 - 11:00)",
+    "第二部份 Part 2 (HKT 11:05 - 12:00)",
+    "Y. Y. Chan - Award-winning children’s book author"
+   ],
+   "title": "Y. Y. Chan -  Award-winning children’s book author"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "1144117",
+   "parts": [
+    "足本 Full (HKT 10:05 - 12:00)",
+    "第一部份 Part 1 (HKT 10:05 - 11:00)",
+    "第二部份 Part 2 (HKT 11:05 - 12:00)",
+    "Carlos Escueta - Sports",
+    "Operation Santa Claus",
+    "Justine Campbell - Love and friendship"
+   ],
+   "title": "Carlos Escueta - Sports / Operation Santa Claus / Justine Campbell - Love and friendship"
+  },
+  {
    "date": "2026-12-04",
    "id": "1143651",
    "parts": [
@@ -51,5 +75,5 @@
    "title": "Chris Wan Feng - All things art and culture in Hong Kong / Raphael Blet - The Bright Side"
   }
  ],
- "fetchedAt": "2026-12-07"
+ "fetchedAt": "2026-12-08"
 }
