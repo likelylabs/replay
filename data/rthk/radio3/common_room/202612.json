@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-08",
+   "id": "1144372",
+   "parts": [
+    "足本 Full (HKT 21:05 - 22:00)"
+   ],
+   "title": "Open Space - Hong Kong Taoist Association The Yuen Yuen Institute No.2 Secondary School"
+  },
+  {
    "date": "2026-12-07",
    "id": "1144124",
    "parts": [
@@ -41,5 +49,5 @@
    "title": "Special Open Space - “We Write ‧ We Sing” Music Competition"
   }
  ],
- "fetchedAt": "2026-12-08"
+ "fetchedAt": "2026-12-09"
 }

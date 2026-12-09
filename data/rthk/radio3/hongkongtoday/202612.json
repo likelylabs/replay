@@ -1,6 +1,30 @@
 {
  "episodes": [
   {
+   "date": "2026-12-09",
+   "id": "1144637",
+   "parts": [
+    "足本 Full (HKT 06:30 - 08:00)",
+    "第一部份 Part 1 (HKT 06:30 - 07:00)",
+    "第二部份 Part 2 (HKT 07:00 - 08:00)",
+    "Government approves higher bus fares",
+    "At least 11 injured in Tseung Kwan O collision",
+    "IOMed sec-gen praises membership growth",
+    "IOMed hailed for rapid progress in first year",
+    "SAR hosts global sports leaders for ANOC meeting",
+    "Lee says design, innovation key to pension schemes",
+    "Tech chief gauges cybersecurity plugs for loopholes",
+    "Lawmaker welcomes proposed dog-control measures",
+    "'UN report underlines China's rapid progress'",
+    "China Nov exports up 30.2pc, imports surge 41.8pc",
+    "Far-right German party takes control of regional govt",
+    "Eisenkot says nearing deal to become Israeli PM",
+    "Amnesty Int'l rewards groups backing Gaza",
+    "PSG held by Villa as Barca overcome City"
+   ],
+   "title": "Wednesday"
+  },
+  {
    "date": "2026-12-08",
    "id": "1144362",
    "parts": [
@@ -156,5 +180,5 @@
    "title": "Tuesday"
   }
  ],
- "fetchedAt": "2026-12-08"
+ "fetchedAt": "2026-12-09"
 }

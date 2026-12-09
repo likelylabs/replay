@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-09",
+   "id": "1144640",
+   "parts": [
+    "第一部份 Part 1 (HKT 10:05 - 11:00)"
+   ],
+   "title": "Sam Fong - Family photographer"
+  },
+  {
    "date": "2026-12-08",
    "id": "1144365",
    "parts": [
@@ -75,5 +83,5 @@
    "title": "Chris Wan Feng - All things art and culture in Hong Kong / Raphael Blet - The Bright Side"
   }
  ],
- "fetchedAt": "2026-12-08"
+ "fetchedAt": "2026-12-09"
 }

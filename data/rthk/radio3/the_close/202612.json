@@ -1,6 +1,18 @@
 {
  "episodes": [
   {
+   "date": "2026-12-08",
+   "id": "1144369",
+   "parts": [
+    "足本 Full (HKT 17:05 - 18:00)",
+    "Business and Market Discussion - Peter Guy and Xiaolin Chen",
+    "Eric Chan - Funding Trends in Hong Kong and Across Asia",
+    "Rebecca Fannin - Mastering the AI Capital Cycle",
+    "Joshua Lau - Shifting Global Supply Chains"
+   ],
+   "title": "The Close"
+  },
+  {
    "date": "2026-12-07",
    "id": "1144121",
    "parts": [
@@ -56,5 +68,5 @@
    "title": "The Close"
   }
  ],
- "fetchedAt": "2026-12-08"
+ "fetchedAt": "2026-12-09"
 }
