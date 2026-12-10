@@ -1,6 +1,16 @@
 {
  "episodes": [
   {
+   "date": "2026-12-09",
+   "id": "1132220",
+   "parts": [
+    "足本 Full (HKT 15:00 - 17:00)",
+    "第一部份 Part 1 (HKT 15:00 - 16:00)",
+    "第二部份 Part 2 (HKT 16:05 - 17:00)"
+   ],
+   "title": "Lausanne Chamber Orchestra: Renaud Capuçon and Francesco Piemontesi"
+  },
+  {
    "date": "2026-12-08",
    "id": "1132205",
    "parts": [
@@ -51,5 +61,5 @@
    "title": "Giovanni Sollima Plays Bach"
   }
  ],
- "fetchedAt": "2026-12-09"
+ "fetchedAt": "2026-12-10"
 }

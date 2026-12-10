@@ -1,6 +1,17 @@
 {
  "episodes": [
   {
+   "date": "2026-12-09",
+   "id": "1144644",
+   "parts": [
+    "足本 Full (HKT 17:05 - 18:00)",
+    "Business and Markets Discussion",
+    "Stephanie Leung - Long Term Financial Planning",
+    "Albert Park - Asian Development Outlook December 2026"
+   ],
+   "title": "The Close"
+  },
+  {
    "date": "2026-12-08",
    "id": "1144369",
    "parts": [
@@ -68,5 +79,5 @@
    "title": "The Close"
   }
  ],
- "fetchedAt": "2026-12-09"
+ "fetchedAt": "2026-12-10"
 }

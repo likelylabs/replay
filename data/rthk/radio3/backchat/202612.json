@@ -1,6 +1,30 @@
 {
  "episodes": [
   {
+   "date": "2026-12-10",
+   "id": "1144856",
+   "parts": [
+    "足本 Full (HKT 09:05 - 10:00)",
+    "Centre for Medical Products Regulation launch",
+    "Student physical health report",
+    "HKU study on distant earthquakes and aftershocks",
+    "AI used to track marine invertebrates heartbeat"
+   ],
+   "title": "Centre for Medical Products Regulation launch / Student physical health report / HKU study on distant earthquakes and aftershocks / AI used to track marine invertebrates heartbeat"
+  },
+  {
+   "date": "2026-12-09",
+   "id": "1144639",
+   "parts": [
+    "足本 Full (HKT 09:05 - 10:00)",
+    "WAIC Hong Kong Global AI Conference",
+    "International Organization for Mediation forum",
+    "Effectiveness of Hong Kong's fertility measures",
+    "New York subway murder"
+   ],
+   "title": "WAIC Hong Kong Global AI Conference / International Organization for Mediation forum / Effectiveness of Hong Kong's fertility measures / New York subway murder"
+  },
+  {
    "date": "2026-12-08",
    "id": "1144364",
    "parts": [
@@ -67,5 +91,5 @@
    "title": "US new tariffs / CityU study on fructose and cancer / EdUHK develops health coach mobile app"
   }
  ],
- "fetchedAt": "2026-12-09"
+ "fetchedAt": "2026-12-10"
 }

@@ -1,6 +1,33 @@
 {
  "episodes": [
   {
+   "date": "2026-12-10",
+   "id": "1144854",
+   "parts": [
+    "足本 Full (HKT 06:30 - 08:00)",
+    "第一部份 Part 1 (HKT 06:30 - 07:00)",
+    "第二部份 Part 2 (HKT 07:00 - 08:00)",
+    "El Nino among factors for unusual December weather",
+    "'Help the elderly brave the cold'",
+    "Check-in disruption for airport passengers",
+    "CM hospital to roll out 24-hour inpatient services",
+    "'Strong interest in Hung Shui Kiu Industry Park'",
+    "Ocean Park deficit widens to HK$385m",
+    "'Suppliers face penalties if recycling targets missed'",
+    "'Fare hike requests for buses carefully scrutinised'",
+    "IOMed offers another option to settle disputes: ICJ judge",
+    "Shanghai team to attend Taipei annual forum",
+    "China CPI up 0.6pc last month",
+    "'HK ideal hub to bring talent into real world'",
+    "Academic says US education system under scrutiny",
+    "Supergroup BTS conquers Billboard tours chart",
+    "Israeli strikes kill at least 3 in Gaza",
+    "Brazil octopus species using trash for homes",
+    "Real Madrid end Arsenal's unbeaten Euro streak"
+   ],
+   "title": "Thursday"
+  },
+  {
    "date": "2026-12-09",
    "id": "1144637",
    "parts": [
@@ -180,5 +207,5 @@
    "title": "Tuesday"
   }
  ],
- "fetchedAt": "2026-12-09"
+ "fetchedAt": "2026-12-10"
 }
