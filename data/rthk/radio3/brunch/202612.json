@@ -1,12 +1,25 @@
 {
  "episodes": [
   {
+   "date": "2026-12-11",
+   "id": "1145089",
+   "parts": [
+    "足本 Full (HKT 10:05 - 12:00)",
+    "第一部份 Part 1 (HKT 10:05 - 11:00)",
+    "第二部份 Part 2 (HKT 11:05 - 12:00)",
+    "Eleni Wang and Muzna Anam - Food memory in Soundbite",
+    "Operation Santa Claus"
+   ],
+   "title": "Eleni Wang and Muzna Anam - Food memory in Soundbite / Operation Santa Claus"
+  },
+  {
    "date": "2026-12-10",
    "id": "1144857",
    "parts": [
     "足本 Full (HKT 10:05 - 12:00)",
     "第一部份 Part 1 (HKT 10:05 - 11:00)",
-    "第二部份 Part 2 (HKT 11:05 - 12:00)"
+    "第二部份 Part 2 (HKT 11:05 - 12:00)",
+    "The bright side"
    ],
    "title": "Brunch with Saadia"
   },
@@ -96,5 +109,5 @@
    "title": "Chris Wan Feng - All things art and culture in Hong Kong / Raphael Blet - The Bright Side"
   }
  ],
- "fetchedAt": "2026-12-10"
+ "fetchedAt": "2026-12-11"
 }

@@ -1,6 +1,22 @@
 {
  "episodes": [
   {
+   "date": "2026-12-11",
+   "id": "1145093",
+   "title": "The Close"
+  },
+  {
+   "date": "2026-12-10",
+   "id": "1144861",
+   "parts": [
+    "足本 Full (HKT 17:05 - 18:00)",
+    "Business and Markets Discussion",
+    "Roland Kastoun - AI and Legacy Systems",
+    "Jo Lodder - Business of Sports"
+   ],
+   "title": "The Close"
+  },
+  {
    "date": "2026-12-09",
    "id": "1144644",
    "parts": [
@@ -79,5 +95,5 @@
    "title": "The Close"
   }
  ],
- "fetchedAt": "2026-12-10"
+ "fetchedAt": "2026-12-11"
 }

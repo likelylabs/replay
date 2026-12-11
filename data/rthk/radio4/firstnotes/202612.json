@@ -1,6 +1,16 @@
 {
  "episodes": [
   {
+   "date": "2026-12-11",
+   "id": "1145100",
+   "parts": [
+    "足本 Full (HKT 08:05 - 10:00)",
+    "第一部份 Part 1 (HKT 08:05 - 09:00)",
+    "第二部份 Part 2 (HKT 09:05 - 10:00)"
+   ],
+   "title": "First Notes 由聆開始"
+  },
+  {
    "date": "2026-12-10",
    "id": "1144868",
    "parts": [
@@ -83,5 +93,5 @@
    "title": "First Notes 由聆開始"
   }
  ],
- "fetchedAt": "2026-12-10"
+ "fetchedAt": "2026-12-11"
 }

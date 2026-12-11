@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-10",
+   "id": "1144864",
+   "parts": [
+    "足本 Full (HKT 21:05 - 22:00)"
+   ],
+   "title": "Open Space - CCC Fong Yun Wah Secondary School"
+  },
+  {
    "date": "2026-12-09",
    "id": "1144647",
    "parts": [
@@ -57,5 +65,5 @@
    "title": "Special Open Space - “We Write ‧ We Sing” Music Competition"
   }
  ],
- "fetchedAt": "2026-12-10"
+ "fetchedAt": "2026-12-11"
 }

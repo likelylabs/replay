@@ -1,6 +1,33 @@
 {
  "episodes": [
   {
+   "date": "2026-12-11",
+   "id": "1145086",
+   "parts": [
+    "足本 Full (HKT 06:30 - 08:00)",
+    "第一部份 Part 1 (HKT 06:30 - 07:00)",
+    "第二部份 Part 2 (HKT 07:00 - 08:00)",
+    "President Xi delivers key speech at economic meeting",
+    "US to extend China trade truce, Trump says",
+    "Beijing denounce US ban on Chinese car imports",
+    "Major HK banks raise interest rates",
+    "HKMA hikes rate on the back of US move",
+    "Cyberattackers stronger than HK's defences: Sun Dong",
+    "HKMA 'highly concerned' about AI-driven cyberattacks",
+    "Water World to stay open for the winter",
+    "HK businesses broadly optimistic on 2027 outlook",
+    "John Lee says HK to help forge I&T centre in GBA",
+    "Exports tipped to grow by 10pc in 2027, says TDC",
+    "New regulation to speed up medical approval process",
+    "Researchers using AI to track marine animal heartbeats",
+    "Record-sized machine completes tunnel excavation",
+    "Eisenkot sworn in as Israel's new prime minister",
+    "Putin sees no near-term end to Ukraine conflict",
+    "Frustrating night for English clubs in Europe"
+   ],
+   "title": "Friday"
+  },
+  {
    "date": "2026-12-10",
    "id": "1144854",
    "parts": [
@@ -207,5 +234,5 @@
    "title": "Tuesday"
   }
  ],
- "fetchedAt": "2026-12-10"
+ "fetchedAt": "2026-12-11"
 }
