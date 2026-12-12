@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-11",
+   "id": "1145096",
+   "parts": [
+    "足本 Full (HKT 21:05 - 22:00)"
+   ],
+   "title": "SportsFix - Chan Hon Kei"
+  },
+  {
    "date": "2026-12-10",
    "id": "1144864",
    "parts": [
@@ -65,5 +73,5 @@
    "title": "Special Open Space - “We Write ‧ We Sing” Music Competition"
   }
  ],
- "fetchedAt": "2026-12-11"
+ "fetchedAt": "2026-12-12"
 }

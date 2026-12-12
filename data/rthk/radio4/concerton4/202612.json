@@ -1,6 +1,16 @@
 {
  "episodes": [
   {
+   "date": "2026-12-11",
+   "id": "1137128",
+   "parts": [
+    "足本 Full (HKT 20:00 - 22:00)",
+    "第一部份 Part 1 (HKT 20:00 - 21:00)",
+    "第二部份 Part 2 (HKT 21:00 - 22:00)"
+   ],
+   "title": "Il Pomo d’Oro and Francesco Corti: Concerti"
+  },
+  {
    "date": "2026-12-10",
    "id": "1137123",
    "parts": [
@@ -86,5 +96,5 @@
    "title": "String Quartet Biennale at the Philharmonie de Paris: Quatuor Ébène and Belcea Quartet (Concert 1)"
   }
  ],
- "fetchedAt": "2026-12-11"
+ "fetchedAt": "2026-12-12"
 }

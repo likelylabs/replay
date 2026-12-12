@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-12",
+   "id": "1145331",
+   "parts": [
+    "足本 Full (HKT 07:30 - 08:00)"
+   ],
+   "title": "Hong Kong Heritage"
+  },
+  {
    "date": "2026-12-06",
    "id": "1144000",
    "parts": [
@@ -17,5 +25,5 @@
    "title": "Hong Kong Heritage"
   }
  ],
- "fetchedAt": "2026-12-11"
+ "fetchedAt": "2026-12-12"
 }

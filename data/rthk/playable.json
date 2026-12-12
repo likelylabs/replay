@@ -243,6 +243,10 @@
   "checkedAt": "2026-12-06",
   "ok": true
  },
+ "pth/2025youngmusicsat/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "pth/2025youngmusicsun/2026-11-15": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -351,6 +355,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "pth/MoonlightDejavu1/2026-12-11": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "pth/OldiesStationWX/2026-11-15": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -377,6 +385,10 @@
  },
  "pth/OldiesStationWX/2026-12-06": {
   "checkedAt": "2026-12-07",
+  "ok": true
+ },
+ "pth/OldiesStationWX/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "pth/allegrosat/2026-05-30": {
@@ -475,6 +487,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "pth/ezone2020/2026-12-11": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "pth/g1646_jazz/2026-09-24": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -493,6 +509,10 @@
  },
  "pth/g1656_b_side_music/2026-12-04": {
   "checkedAt": "2026-12-05",
+  "ok": true
+ },
+ "pth/g1656_b_side_music/2026-12-11": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "pth/g1660_transplant_breakthrough/2026-11-16": {
@@ -597,9 +617,13 @@
   "ok": true
  },
  "pth/g1698_rip_on_my_way/2026-12-10": {
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-12",
   "firstMissAt": "2026-12-10",
   "ok": false
+ },
+ "pth/g1698_rip_on_my_way/2026-12-11": {
+  "checkedAt": "2026-12-12",
+  "ok": true
  },
  "pth/greaterchina2018/2026-11-15": {
   "checkedAt": "2026-11-21",
@@ -785,6 +809,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "pth/keepuco/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "pth/knowledge/2026-11-21": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -795,6 +823,10 @@
  },
  "pth/knowledge/2026-12-05": {
   "checkedAt": "2026-12-05",
+  "ok": true
+ },
+ "pth/knowledge/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "pth/morningsuite/2026-11-20": {
@@ -877,6 +909,10 @@
   "checkedAt": "2026-12-06",
   "ok": true
  },
+ "pth/musicuniverse/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "pth/newpeople/2026-11-14": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -891,6 +927,10 @@
  },
  "pth/newpeople/2026-12-05": {
   "checkedAt": "2026-12-06",
+  "ok": true
+ },
+ "pth/newpeople/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "pth/noonnews/2026-11-20": {
@@ -1007,6 +1047,10 @@
  },
  "pth/p2368_arts_beyond_boundaries/2026-12-04": {
   "checkedAt": "2026-12-05",
+  "ok": true
+ },
+ "pth/p2368_arts_beyond_boundaries/2026-12-11": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "pth/p2373_gba_heritage/2026-09-21": {
@@ -1357,6 +1401,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "pth/wanjianxinwencaijing/2026-12-11": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "pth/xinzijingguangchang/2026-11-20": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -1465,6 +1513,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "pth/yinyuebaobao/2026-12-11": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio1/12oclocknews/2026-11-20": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -1541,6 +1593,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio1/12oclocknews/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio1/18heartfeltvibes/2026-11-20": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -1597,6 +1653,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio1/18heartfeltvibes/2026-12-11": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio1/50YearsAfter/2026-11-14": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -1611,6 +1671,10 @@
  },
  "radio1/50YearsAfter/2026-12-05": {
   "checkedAt": "2026-12-06",
+  "ok": true
+ },
+ "radio1/50YearsAfter/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio1/5yp_pa2026_radiophonein/2026-09-17": {
@@ -1695,6 +1759,10 @@
  },
  "radio1/6oclocknews/2026-12-10": {
   "checkedAt": "2026-12-11",
+  "ok": true
+ },
+ "radio1/6oclocknews/2026-12-11": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio1/BeautifulSunday/2026-11-15": {
@@ -1783,6 +1851,10 @@
  },
  "radio1/Free_as_the_wind/2026-12-10": {
   "checkedAt": "2026-12-11",
+  "ok": true
+ },
+ "radio1/Free_as_the_wind/2026-12-11": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio1/HK2000/2026-11-20": {
@@ -1891,6 +1963,10 @@
  },
  "radio1/Hongkongstory/2026-12-11": {
   "checkedAt": "2026-12-11",
+  "ok": true
+ },
+ "radio1/Hongkongstory/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio1/Moneyprogram/2026-11-20": {
@@ -2013,6 +2089,10 @@
   "checkedAt": "2026-12-06",
   "ok": true
  },
+ "radio1/World_in_a_Nutshell/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio1/YesWeCan/2026-11-15": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -2043,6 +2123,10 @@
  },
  "radio1/accountability/2026-12-05": {
   "checkedAt": "2026-12-05",
+  "ok": true
+ },
+ "radio1/accountability/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio1/always_by_your_side/2026-11-14": {
@@ -2153,6 +2237,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio1/cibs_we_broadcast/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio1/city_snapshot2021/2026-11-15": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -2181,6 +2269,10 @@
   "checkedAt": "2026-12-07",
   "ok": true
  },
+ "radio1/city_snapshot2021/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio1/climate_watcher2017/2026-11-14": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -2195,6 +2287,10 @@
  },
  "radio1/climate_watcher2017/2026-12-05": {
   "checkedAt": "2026-12-06",
+  "ok": true
+ },
+ "radio1/climate_watcher2017/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio1/echo_before_dawn/2026-11-16": {
@@ -2293,6 +2389,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio1/eveningnews/2026-12-11": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio1/free_as_the_wind_sunday/2026-11-15": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -2375,6 +2475,10 @@
  },
  "radio1/fresh_morning/2026-12-11": {
   "checkedAt": "2026-12-11",
+  "ok": true
+ },
+ "radio1/fresh_morning/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio1/halls_of_knowledge/2026-11-15": {
@@ -2541,6 +2645,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio1/hktoday/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio1/infinitefuture/2026-11-14": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -2555,6 +2663,10 @@
  },
  "radio1/infinitefuture/2026-12-05": {
   "checkedAt": "2026-12-06",
+  "ok": true
+ },
+ "radio1/infinitefuture/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio1/insearchofintangibleheritage/2026-11-14": {
@@ -2587,6 +2699,10 @@
  },
  "radio1/investment_era/2026-12-05": {
   "checkedAt": "2026-12-06",
+  "ok": true
+ },
+ "radio1/investment_era/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio1/itsahappyday/2026-11-20": {
@@ -2733,6 +2849,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio1/openline_openview/2026-12-11": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio1/our_sportsday/2026-11-14": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -2853,6 +2973,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio1/seesaw/2026-12-11": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio1/showdown/2026-11-15": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -2937,6 +3061,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio1/sound_of_nature/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio1/sport4life/2026-11-20": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -3017,6 +3145,10 @@
   "checkedAt": "2026-12-06",
   "ok": true
  },
+ "radio1/talent_exchange/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio1/the_literature_banquet/2026-10-03": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -3075,6 +3207,10 @@
  },
  "radio1/those_were_the_days/2026-12-11": {
   "checkedAt": "2026-12-11",
+  "ok": true
+ },
+ "radio1/those_were_the_days/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio1/unclesiu_special/2026-11-15": {
@@ -3230,6 +3366,10 @@
   "checkedAt": "2026-12-05",
   "ok": true
  },
+ "radio2/KnowledgeCo/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio2/Teenschoice/2026-03-29": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -3306,6 +3446,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio2/albertau/2026-12-11": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio2/bayareaguide/2026-11-14": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -3322,6 +3466,10 @@
   "checkedAt": "2026-12-06",
   "ok": true
  },
+ "radio2/bayareaguide/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio2/beautiful_forever/2026-11-14": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -3336,6 +3484,10 @@
  },
  "radio2/beautiful_forever/2026-12-05": {
   "checkedAt": "2026-12-06",
+  "ok": true
+ },
+ "radio2/beautiful_forever/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio2/beautifulsunday/2026-11-15": {
@@ -3386,6 +3538,10 @@
   "checkedAt": "2026-12-06",
   "ok": true
  },
+ "radio2/blithesometime/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio2/bookview/2026-11-14": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -3416,6 +3572,10 @@
  },
  "radio2/chinesepopchart/2026-12-05": {
   "checkedAt": "2026-12-06",
+  "ok": true
+ },
+ "radio2/chinesepopchart/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio2/cpopvibe/2026-11-15": {
@@ -3570,6 +3730,10 @@
   "checkedAt": "2026-12-06",
   "ok": true
  },
+ "radio2/jackyclub/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio2/k_pop_upbeat/2026-03-29": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -3654,6 +3818,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio2/keepuco/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio2/ladiesnight/2026-11-20": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -3708,6 +3876,10 @@
  },
  "radio2/ladiesnight/2026-12-10": {
   "checkedAt": "2026-12-11",
+  "ok": true
+ },
+ "radio2/ladiesnight/2026-12-11": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio2/languageacademy/2026-11-15": {
@@ -3780,6 +3952,10 @@
  },
  "radio2/letthemusicspeak/2026-12-11": {
   "checkedAt": "2026-12-11",
+  "ok": true
+ },
+ "radio2/letthemusicspeak/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio2/madeinhk/2026-11-20": {
@@ -3995,6 +4171,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio2/musicinaction/2026-12-11": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio2/musiclife/2026-11-20": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -4103,6 +4283,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio2/musiclover/2026-12-11": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio2/musicunbound/2026-11-15": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -4187,6 +4371,10 @@
   "checkedAt": "2026-12-06",
   "ok": true
  },
+ "radio2/six_strings_attached/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio2/subtle_sensuality/2026-11-20": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -4241,6 +4429,10 @@
  },
  "radio2/subtle_sensuality/2026-12-10": {
   "checkedAt": "2026-12-11",
+  "ok": true
+ },
+ "radio2/subtle_sensuality/2026-12-11": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio2/sundayplayground/2026-11-15": {
@@ -4383,6 +4575,10 @@
   "checkedAt": "2026-12-06",
   "ok": true
  },
+ "radio2/zturday/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio3/100/2026-11-15": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -4454,6 +4650,10 @@
  },
  "radio3/after_hours/2026-12-10": {
   "checkedAt": "2026-12-11",
+  "ok": true
+ },
+ "radio3/after_hours/2026-12-11": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio3/backchat/2026-11-20": {
@@ -4628,6 +4828,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio3/common_room/2026-12-11": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio3/culturezine/2026-08-01": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -4750,6 +4954,10 @@
  },
  "radio3/hongkongheritage/2026-12-06": {
   "checkedAt": "2026-12-07",
+  "ok": true
+ },
+ "radio3/hongkongheritage/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio3/hongkongtoday/2026-11-20": {
@@ -5008,6 +5216,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio3/newsateleven/2026-12-11": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio3/newsatone/2026-11-20": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -5084,6 +5296,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio3/newsatone/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio3/newswrap/2026-11-20": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -5138,6 +5354,10 @@
  },
  "radio3/newswrap/2026-12-10": {
   "checkedAt": "2026-12-11",
+  "ok": true
+ },
+ "radio3/newswrap/2026-12-11": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio3/nightmusic/2026-11-21": {
@@ -5220,6 +5440,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio3/nightmusic/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio3/nsa/2026-11-15": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -5292,6 +5516,10 @@
   "checkedAt": "2026-12-06",
   "ok": true
  },
+ "radio3/rolled_gold/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio3/rthknews/2026-11-15": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -5320,6 +5548,10 @@
   "checkedAt": "2026-12-05",
   "ok": true
  },
+ "radio3/saturdayearly/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio3/saturdayyumcha/2026-11-14": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -5334,6 +5566,10 @@
  },
  "radio3/saturdayyumcha/2026-12-05": {
   "checkedAt": "2026-12-06",
+  "ok": true
+ },
+ "radio3/saturdayyumcha/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio3/snackattack/2026-11-15": {
@@ -5354,6 +5590,10 @@
  },
  "radio3/sosaturday/2026-12-05": {
   "checkedAt": "2026-12-06",
+  "ok": true
+ },
+ "radio3/sosaturday/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio3/sportsbreak/2026-10-03": {
@@ -5520,6 +5760,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio3/sunsetsounds_simonwillson/2026-12-11": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio3/thatsanidea/2026-11-15": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -5585,9 +5829,8 @@
   "ok": true
  },
  "radio3/the_close/2026-12-11": {
-  "checkedAt": "2026-12-11",
-  "firstMissAt": "2026-12-11",
-  "ok": false
+  "checkedAt": "2026-12-12",
+  "ok": true
  },
  "radio3/thebrew/2026-11-20": {
   "checkedAt": "2026-11-21",
@@ -5701,6 +5944,10 @@
   "checkedAt": "2026-12-05",
   "ok": true
  },
+ "radio3/trendingchina/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio3/urdu/2026-11-15": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -5750,6 +5997,10 @@
   "checkedAt": "2026-12-05",
   "ok": true
  },
+ "radio3/weekend_am/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio3/weekend_roundup/2026-11-15": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -5777,6 +6028,11 @@
  "radio3/weekend_roundup/2026-12-06": {
   "checkedAt": "2026-12-07",
   "ok": true
+ },
+ "radio3/weekend_roundup/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "firstMissAt": "2026-12-12",
+  "ok": false
  },
  "radio4/2026nationaldayfireworks/2026-10-01": {
   "checkedAt": "2026-11-21",
@@ -5840,6 +6096,10 @@
  },
  "radio4/ArtsNews/2026-12-10": {
   "checkedAt": "2026-12-11",
+  "ok": true
+ },
+ "radio4/ArtsNews/2026-12-11": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio4/Aubade/2026-11-21": {
@@ -5920,6 +6180,10 @@
  },
  "radio4/Aubade/2026-12-11": {
   "checkedAt": "2026-12-11",
+  "ok": true
+ },
+ "radio4/Aubade/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio4/Cantilena/2026-11-14": {
@@ -6082,6 +6346,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio4/Reflection/2026-12-11": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio4/anewchristmas2026/2026-12-06": {
   "checkedAt": "2026-12-07",
   "ok": true
@@ -6230,6 +6498,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio4/concerton4/2026-12-11": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio4/concerton4rpt/2026-11-20": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -6352,6 +6624,10 @@
  },
  "radio4/delightinabite/2026-12-11": {
   "checkedAt": "2026-12-11",
+  "ok": true
+ },
+ "radio4/delightinabite/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio4/earthandheaveninsong/2026-12-06": {
@@ -6478,6 +6754,10 @@
   "checkedAt": "2026-12-06",
   "ok": true
  },
+ "radio4/music_insider/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio4/musicalexoticism/2026-12-06": {
   "checkedAt": "2026-12-07",
   "ok": true
@@ -6586,6 +6866,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio4/nightmusic/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio4/nocturne/2026-11-20": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -6640,6 +6924,10 @@
  },
  "radio4/nocturne/2026-12-10": {
   "checkedAt": "2026-12-11",
+  "ok": true
+ },
+ "radio4/nocturne/2026-12-11": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio4/onebeltoneroad_centralasia/2026-11-15": {
@@ -6698,6 +6986,10 @@
   "checkedAt": "2026-12-06",
   "ok": true
  },
+ "radio4/r4musicacademy/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio4/saturdaymorningon4/2026-11-14": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -6712,6 +7004,10 @@
  },
  "radio4/saturdaymorningon4/2026-12-05": {
   "checkedAt": "2026-12-05",
+  "ok": true
+ },
+ "radio4/saturdaymorningon4/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio4/simplyclassical/2026-11-20": {
@@ -6768,6 +7064,10 @@
  },
  "radio4/simplyclassical/2026-12-10": {
   "checkedAt": "2026-12-11",
+  "ok": true
+ },
+ "radio4/simplyclassical/2026-12-11": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio4/sundayclassics/2026-09-27": {
@@ -6846,6 +7146,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio4/sunsetmusicdiary/2026-12-11": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio4/theclassicalandthecurious/2026-11-14": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -6860,6 +7164,10 @@
  },
  "radio4/theclassicalandthecurious/2026-12-05": {
   "checkedAt": "2026-12-06",
+  "ok": true
+ },
+ "radio4/theclassicalandthecurious/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio4/thecultureshow/2026-10-25": {
@@ -6990,6 +7298,15 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio5/6oclocknews/2026-12-11": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
+ "radio5/6oclocknews/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "firstMissAt": "2026-12-12",
+  "ok": false
+ },
  "radio5/77prc_celebration/2026-10-02": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -7008,6 +7325,10 @@
  },
  "radio5/Apower/2026-12-05": {
   "checkedAt": "2026-12-06",
+  "ok": true
+ },
+ "radio5/Apower/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio5/beautifulsunday/2026-11-15": {
@@ -7040,6 +7361,10 @@
  },
  "radio5/bigbrothersong/2026-12-05": {
   "checkedAt": "2026-12-06",
+  "ok": true
+ },
+ "radio5/bigbrothersong/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio5/chances/2026-11-15": {
@@ -7194,6 +7519,10 @@
   "checkedAt": "2026-12-05",
   "ok": true
  },
+ "radio5/elderly_go/2026-12-11": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio5/elderly_meditowellness/2026-11-16": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -7330,6 +7659,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio5/eveningnews/2026-12-11": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio5/goodpost/2026-11-17": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -7360,6 +7693,10 @@
  },
  "radio5/greater_bay_area_tco/2026-12-05": {
   "checkedAt": "2026-12-06",
+  "ok": true
+ },
+ "radio5/greater_bay_area_tco/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio5/green_fighting/2026-11-19": {
@@ -7462,6 +7799,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio5/hellosunrise/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio5/hktoday/2026-11-19": {
   "checkedAt": "2026-11-22",
   "firstMissAt": "2026-11-21",
@@ -7553,13 +7894,18 @@
   "ok": false
  },
  "radio5/hktoday/2026-12-10": {
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-12",
   "firstMissAt": "2026-12-10",
   "ok": false
  },
  "radio5/hktoday/2026-12-11": {
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-12",
   "firstMissAt": "2026-12-11",
+  "ok": false
+ },
+ "radio5/hktoday/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "firstMissAt": "2026-12-12",
   "ok": false
  },
  "radio5/hong_kong_phonograph/2026-11-18": {
@@ -7624,6 +7970,10 @@
  },
  "radio5/listen_know_more/2026-12-05": {
   "checkedAt": "2026-12-06",
+  "ok": true
+ },
+ "radio5/listen_know_more/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio5/merry_mary/2026-11-15": {
@@ -7958,6 +8308,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio5/tco/2026-12-12": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio5/tcoexcitingnight/2026-11-21": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -8024,6 +8378,10 @@
  },
  "radio5/tcoexcitingnight/2026-12-11": {
   "checkedAt": "2026-12-11",
+  "ok": true
+ },
+ "radio5/tcoexcitingnight/2026-12-12": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio5/tconight/2026-11-20": {
@@ -8106,6 +8464,10 @@
   "checkedAt": "2026-12-11",
   "ok": true
  },
+ "radio5/tconight/2026-12-11": {
+  "checkedAt": "2026-12-12",
+  "ok": true
+ },
  "radio5/teensforgreen/2026-11-20": {
   "checkedAt": "2026-11-21",
   "ok": true
@@ -8116,6 +8478,10 @@
  },
  "radio5/teensforgreen/2026-12-04": {
   "checkedAt": "2026-12-05",
+  "ok": true
+ },
+ "radio5/teensforgreen/2026-12-11": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio5/thoughts_on_philosophy/2026-09-10": {
@@ -8208,6 +8574,10 @@
  },
  "radio5/what_a_cozy_evening/2026-12-10": {
   "checkedAt": "2026-12-11",
+  "ok": true
+ },
+ "radio5/what_a_cozy_evening/2026-12-11": {
+  "checkedAt": "2026-12-12",
   "ok": true
  },
  "radio5/wisdom_of_the_chinese_classics/2026-11-14": {
