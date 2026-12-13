@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-13",
+   "id": "1145503",
+   "parts": [
+    "足本 Full (HKT 09:30 - 10:00)"
+   ],
+   "title": "Halo Jakarta! Hello Hong Kong! Ep145: 印尼巴厘巴板市文體旅辦公室主任 Ratih Kusuma - 巴厘巴板節（Balikpapan Fest）"
+  },
+  {
    "date": "2026-12-06",
    "id": "1144027",
    "parts": [
@@ -9,5 +17,5 @@
    "title": "Halo Jakarta! Hello Hong Kong! Ep144 ：印尼社區發展志願者Mami Koga - 永續農場如何改變生活"
   }
  ],
- "fetchedAt": "2026-12-12"
+ "fetchedAt": "2026-12-13"
 }
