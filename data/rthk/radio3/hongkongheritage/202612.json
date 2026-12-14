@@ -1,12 +1,20 @@
 {
  "episodes": [
   {
+   "date": "2026-12-13",
+   "id": "1145476",
+   "parts": [
+    "足本 Full (HKT 18:15 - 18:50)"
+   ],
+   "title": "Hong Kong Heritage (repeat)"
+  },
+  {
    "date": "2026-12-12",
    "id": "1145331",
    "parts": [
     "足本 Full (HKT 07:30 - 08:00)"
    ],
-   "title": "Hong Kong Heritage"
+   "title": "Hong Kong Heritage (repeat) - Uncle Ray"
   },
   {
    "date": "2026-12-06",
@@ -14,7 +22,7 @@
    "parts": [
     "足本 Full (HKT 18:15 - 18:50)"
    ],
-   "title": "Hong Kong Heritage"
+   "title": "Hong Kong Heritage (repeat)"
   },
   {
    "date": "2026-12-05",
@@ -22,8 +30,8 @@
    "parts": [
     "足本 Full (HKT 07:30 - 08:00)"
    ],
-   "title": "Hong Kong Heritage"
+   "title": "Hong Kong Heritage (repeat) – Graham Earnshaw on Isabella Bird"
   }
  ],
- "fetchedAt": "2026-12-13"
+ "fetchedAt": "2026-12-14"
 }

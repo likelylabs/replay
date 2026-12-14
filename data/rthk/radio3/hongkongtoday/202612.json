@@ -1,6 +1,31 @@
 {
  "episodes": [
   {
+   "date": "2026-12-14",
+   "id": "1145617",
+   "parts": [
+    "足本 Full (HKT 06:30 - 08:00)",
+    "第一部份 Part 1 (HKT 06:30 - 07:00)",
+    "第二部份 Part 2 (HKT 07:00 - 08:00)",
+    "China mourns victims of 1937 Nanjing Massacre",
+    "Officials pay tribute to Nanjing Massacre victims",
+    "FS vows financial support for blueprint policies",
+    "HKIRC to launch real-time cyber threat alerts",
+    "More space missions for HKers in future: tech chief",
+    "Govt highly concerned over fatal work accident",
+    "Cancer patients urged to be wary of AI health advice",
+    "CUHK pioneers 3D-printing and robotic hip replacement",
+    "Expert warns against stopping medication during pregnancy",
+    "Refugees centre benefits from Operation Santa Claus",
+    "Sydney to mark Bondi Beach shooting first anniversary",
+    "Israel vows to reverse 'catastrophic' international relations",
+    "Trump prepares to host G20 leaders at his golf club",
+    "Bionic man actor Lee Majors dies, aged 87",
+    "Arsenal go six points clear as United lose again"
+   ],
+   "title": "Monday"
+  },
+  {
    "date": "2026-12-11",
    "id": "1145086",
    "parts": [
@@ -234,5 +259,5 @@
    "title": "Tuesday"
   }
  ],
- "fetchedAt": "2026-12-13"
+ "fetchedAt": "2026-12-14"
 }

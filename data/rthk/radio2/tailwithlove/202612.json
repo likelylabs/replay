@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-13",
+   "id": "1145460",
+   "parts": [
+    "足本 Full (HKT 16:00 - 17:00)"
+   ],
+   "title": "嘉賓﹕唐狗會會長Virginia Leung、義工 Joyce Tse"
+  },
+  {
    "date": "2026-12-06",
    "id": "1143984",
    "parts": [
@@ -10,5 +18,5 @@
    "title": "嘉賓﹕袁文傑"
   }
  ],
- "fetchedAt": "2026-12-13"
+ "fetchedAt": "2026-12-14"
 }

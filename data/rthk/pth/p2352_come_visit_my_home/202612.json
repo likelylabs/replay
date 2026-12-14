@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-13",
+   "id": "1127297",
+   "parts": [
+    "足本 Full (HKT 20:05 - 21:00)"
+   ],
+   "title": "Episode 11: Almaty and Turkistan – The Apple City and the 2nd Mecca"
+  },
+  {
    "date": "2026-12-06",
    "id": "1127296",
    "parts": [
@@ -9,5 +17,5 @@
    "title": "Episode 10: Lakes and Mountains – Natural Wonder of Kyrgyzstan"
   }
  ],
- "fetchedAt": "2026-12-13"
+ "fetchedAt": "2026-12-14"
 }
