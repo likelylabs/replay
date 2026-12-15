@@ -1,6 +1,29 @@
 {
  "episodes": [
   {
+   "date": "2026-12-15",
+   "id": "1145855",
+   "parts": [
+    "足本 Full (HKT 06:30 - 08:00)",
+    "第一部份 Part 1 (HKT 06:30 - 07:00)",
+    "第二部份 Part 2 (HKT 07:00 - 08:00)",
+    "President Xi calls for unimpeded trade at G20 summit",
+    "Xi calls for dialogue in solving China-EU trade issues",
+    "Gansu quake death toll rises to 62",
+    "LCSD vows accountability after venue death",
+    "John Lee invokes spirit of Fifth Plenary Session",
+    "Fifth Plenary Session of great significance: official",
+    "Three injured in Tsuen Wan food facility blast",
+    "November surge helps visitor numbers surge past 2025",
+    "Nancy Ip reappointed as HKUST president",
+    "Meta must explain cause of outages: lawmaker",
+    "Liang murder suspect, 17, pleads not guilty",
+    "German AfD leader under scrutiny over war remarks",
+    "Hull up to sixth after victory over Spurs"
+   ],
+   "title": "Tuesday"
+  },
+  {
    "date": "2026-12-14",
    "id": "1145617",
    "parts": [
@@ -259,5 +282,5 @@
    "title": "Tuesday"
   }
  ],
- "fetchedAt": "2026-12-14"
+ "fetchedAt": "2026-12-15"
 }

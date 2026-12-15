@@ -1,6 +1,22 @@
 {
  "episodes": [
   {
+   "date": "2026-12-15",
+   "id": "1145865",
+   "parts": [
+    "足本 Full (HKT 21:05 - 22:00)"
+   ],
+   "title": "Open Space - Immaculate Heart of Mary College"
+  },
+  {
+   "date": "2026-12-14",
+   "id": "1145627",
+   "parts": [
+    "足本 Full (HKT 21:05 - 22:00)"
+   ],
+   "title": "Savvy Earth Savers - Sustainable Giftwrapping"
+  },
+  {
    "date": "2026-12-11",
    "id": "1145096",
    "parts": [
@@ -73,5 +89,5 @@
    "title": "Special Open Space - “We Write ‧ We Sing” Music Competition"
   }
  ],
- "fetchedAt": "2026-12-14"
+ "fetchedAt": "2026-12-15"
 }

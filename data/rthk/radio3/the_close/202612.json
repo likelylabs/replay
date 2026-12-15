@@ -1,6 +1,28 @@
 {
  "episodes": [
   {
+   "date": "2026-12-15",
+   "id": "1145862",
+   "parts": [
+    "足本 Full (HKT 17:05 - 18:00)",
+    "Business and Market Discussion - Peter Guy and Xiaolin Chen",
+    "Ronald Poon - Tokenisation of Markets",
+    "Marcel Fenez - Business of Media and Entertainment"
+   ],
+   "title": "The Close"
+  },
+  {
+   "date": "2026-12-14",
+   "id": "1145624",
+   "parts": [
+    "足本 Full (HKT 17:05 - 18:00)",
+    "Business and Market Discussion - Richard Harris and Tak Lo",
+    "Startup Spotlight - Regor Francis Dadivas and Maila Dadivas",
+    "Joydeep Sengupta - What sets Asia's business leaders apart?"
+   ],
+   "title": "The Close"
+  },
+  {
    "date": "2026-12-11",
    "id": "1145093",
    "parts": [
@@ -101,5 +123,5 @@
    "title": "The Close"
   }
  ],
- "fetchedAt": "2026-12-14"
+ "fetchedAt": "2026-12-15"
 }

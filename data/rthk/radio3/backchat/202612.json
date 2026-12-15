@@ -1,6 +1,18 @@
 {
  "episodes": [
   {
+   "date": "2026-12-15",
+   "id": "1145857",
+   "parts": [
+    "足本 Full (HKT 09:05 - 10:00)",
+    "Fifth Plenary Session seminar",
+    "\"Human\" becomes Word of The Year 2026",
+    "Gadi Eisenkot sworn as Israel's new PM",
+    "AI-powered tech helps detect autism"
+   ],
+   "title": "Fifth Plenary Session seminar / \"Human\" becomes Word of The Year 2026 / Gadi Eisenkot sworn as Israel's new PM / AI-powered tech helps detect autism"
+  },
+  {
    "date": "2026-12-14",
    "id": "1145619",
    "parts": [
@@ -115,5 +127,5 @@
    "title": "US new tariffs / CityU study on fructose and cancer / EdUHK develops health coach mobile app"
   }
  ],
- "fetchedAt": "2026-12-14"
+ "fetchedAt": "2026-12-15"
 }
