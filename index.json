@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T23:05:56+08:00",
+ "generatedAt": "2026-12-16T17:18:50+08:00",
  "crawlerVersion": 1,
  "streamVersion": 1,
  "retentionMonths": 12,
@@ -26,8 +26,8 @@
      "title_zh": "CIBS人人廣播",
      "title_en": "CIBS人人廣播",
      "active": true,
-     "latestDate": "2026-12-12",
-     "episodeCount": 248,
+     "latestDate": "2026-12-16",
+     "episodeCount": 249,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/cibs_we_broadcast/programme_photo.jpeg"
     },
     {
@@ -133,8 +133,8 @@
      "title_zh": "千禧年代",
      "title_en": "千禧年代",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 249,
+     "latestDate": "2026-12-16",
+     "episodeCount": 250,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/HK2000/programme_photo_l.jpg"
     },
     {
@@ -142,8 +142,8 @@
      "title_zh": "午間新聞天地",
      "title_en": "午間新聞天地",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 349,
+     "latestDate": "2026-12-16",
+     "episodeCount": 350,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/12oclocknews/programme_photo.jpg"
     },
     {
@@ -214,8 +214,8 @@
      "title_zh": "大自然之聲",
      "title_en": "大自然之聲",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 299,
+     "latestDate": "2026-12-16",
+     "episodeCount": 300,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/sound_of_nature/programme_photo_l.jpg"
     },
     {
@@ -277,8 +277,8 @@
      "title_zh": "是日快樂",
      "title_en": "是日快樂",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 249,
+     "latestDate": "2026-12-16",
+     "episodeCount": 250,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/itsahappyday/programme_photo_l.jpg"
     },
     {
@@ -286,16 +286,16 @@
      "title_zh": "晚間新聞天地",
      "title_en": "晚間新聞天地",
      "active": true,
-     "latestDate": "2026-12-14",
-     "episodeCount": 348
+     "latestDate": "2026-12-15",
+     "episodeCount": 349
     },
     {
      "slug": "hktoday",
      "title_zh": "晨早新聞天地",
      "title_en": "晨早新聞天地",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 349,
+     "latestDate": "2026-12-16",
+     "episodeCount": 350,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/hktoday/programme_photo.jpg"
     },
     {
@@ -321,8 +321,8 @@
      "title_zh": "清晨爽利 （與第五台聯播）",
      "title_en": "清晨爽利 （與第五台聯播）",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 299,
+     "latestDate": "2026-12-16",
+     "episodeCount": 300,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/fresh_morning/programme_photo_l.jpg"
     },
     {
@@ -366,8 +366,8 @@
      "title_zh": "精靈一點",
      "title_en": "精靈一點",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 249,
+     "latestDate": "2026-12-16",
+     "episodeCount": 250,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/healthpedia/programme_photo_l.jpg"
     },
     {
@@ -429,8 +429,8 @@
      "title_zh": "講東講西 (星期一至五)",
      "title_en": "講東講西 (星期一至五)",
      "active": true,
-     "latestDate": "2026-12-14",
-     "episodeCount": 248,
+     "latestDate": "2026-12-15",
+     "episodeCount": 249,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/Free_as_the_wind/programme_photo_l.jpg"
     },
     {
@@ -447,8 +447,8 @@
      "title_zh": "那些年 張偉基",
      "title_en": "那些年 張偉基",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 248,
+     "latestDate": "2026-12-16",
+     "episodeCount": 249,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/those_were_the_days/programme_photo_l.jpg"
     },
     {
@@ -474,8 +474,8 @@
      "title_zh": "香港故事",
      "title_en": "香港故事",
      "active": true,
-     "latestDate": "2026-12-12",
-     "episodeCount": 248,
+     "latestDate": "2026-12-16",
+     "episodeCount": 250,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/Hongkongstory/programme_photo_l.jpg"
     },
     {
@@ -598,8 +598,8 @@
      "title_zh": "Made in Hong Kong 李志剛",
      "title_en": "Made in Hong Kong 李志剛",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 249,
+     "latestDate": "2026-12-16",
+     "episodeCount": 250,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio2/madeinhk/programme_photo_l.jpg"
     },
     {
@@ -688,8 +688,8 @@
      "title_zh": "她．他．它",
      "title_en": "她．他．它",
      "active": true,
-     "latestDate": "2026-12-14",
-     "episodeCount": 248,
+     "latestDate": "2026-12-15",
+     "episodeCount": 249,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio2/ladiesnight/programme_photo_l.jpg"
     },
     {
@@ -733,8 +733,8 @@
      "title_zh": "晨光第一線",
      "title_en": "晨光第一線",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 249,
+     "latestDate": "2026-12-16",
+     "episodeCount": 250,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio2/morningsuite/programme_photo_l.jpg"
     },
     {
@@ -778,8 +778,8 @@
      "title_zh": "瘋 Show 快活人",
      "title_en": "瘋 Show 快活人",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 249,
+     "latestDate": "2026-12-16",
+     "episodeCount": 250,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio2/crazyandhappy/programme_photo_l.jpg"
     },
     {
@@ -832,8 +832,8 @@
      "title_zh": "輕談淺唱不夜天",
      "title_en": "輕談淺唱不夜天",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 348,
+     "latestDate": "2026-12-16",
+     "episodeCount": 349,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio2/keepuco/407_115.jpg"
     },
     {
@@ -868,8 +868,8 @@
      "title_zh": "音樂中年",
      "title_en": "音樂中年",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 249,
+     "latestDate": "2026-12-16",
+     "episodeCount": 250,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio2/musiclife/programme_photo_l.jpg"
     },
     {
@@ -895,8 +895,8 @@
      "title_zh": "音樂說",
      "title_en": "音樂說",
      "active": true,
-     "latestDate": "2026-12-12",
-     "episodeCount": 248,
+     "latestDate": "2026-12-16",
+     "episodeCount": 249,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio2/letthemusicspeak/9122_115.jpg"
     },
     {
@@ -984,8 +984,8 @@
      "title_zh": "After Hours with Michael Lance",
      "title_en": "After Hours with Michael Lance",
      "active": true,
-     "latestDate": "2026-12-14",
-     "episodeCount": 248,
+     "latestDate": "2026-12-15",
+     "episodeCount": 249,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio3/after_hours/programme_photo_l.jpg"
     },
     {
@@ -993,8 +993,8 @@
      "title_zh": "Backchat",
      "title_en": "Backchat",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 227,
+     "latestDate": "2026-12-16",
+     "episodeCount": 228,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio3/backchat/programme_photo_l.jpg"
     },
     {
@@ -1002,8 +1002,8 @@
      "title_zh": "Brunch",
      "title_en": "Brunch",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 185,
+     "latestDate": "2026-12-16",
+     "episodeCount": 186,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio3/brunch/12454_115.jpg"
     },
     {
@@ -1029,8 +1029,8 @@
      "title_zh": "Early AM",
      "title_en": "Early AM",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 236
+     "latestDate": "2026-12-16",
+     "episodeCount": 237
     },
     {
      "slug": "kinda_sunday",
@@ -1064,8 +1064,8 @@
      "title_zh": "Hong Kong Today",
      "title_en": "Hong Kong Today",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 236,
+     "latestDate": "2026-12-16",
+     "episodeCount": 237,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio3/hongkongtoday/programme_photo.jpg"
     },
     {
@@ -1082,8 +1082,8 @@
      "title_zh": "Money Talk",
      "title_en": "Money Talk",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 247,
+     "latestDate": "2026-12-16",
+     "episodeCount": 248,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio3/money_talk/programme_photo_l.jpg"
     },
     {
@@ -1100,8 +1100,8 @@
      "title_zh": "News at Eleven",
      "title_en": "News at Eleven",
      "active": true,
-     "latestDate": "2026-12-14",
-     "episodeCount": 326,
+     "latestDate": "2026-12-15",
+     "episodeCount": 327,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio3/newsateleven/programme_photo.jpg"
     },
     {
@@ -1109,8 +1109,8 @@
      "title_zh": "News at One",
      "title_en": "News at One",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 347,
+     "latestDate": "2026-12-16",
+     "episodeCount": 348,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio3/newsatone/programme_photo.jpg"
     },
     {
@@ -1127,8 +1127,8 @@
      "title_zh": "Night Music on Radio 3",
      "title_en": "Night Music on Radio 3",
      "active": true,
-     "latestDate": "2026-12-14",
-     "episodeCount": 348,
+     "latestDate": "2026-12-16",
+     "episodeCount": 349,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio3/nightmusic/512_115.jpg"
     },
     {
@@ -1243,8 +1243,8 @@
      "title_zh": "The Brew",
      "title_en": "The Brew",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 247,
+     "latestDate": "2026-12-16",
+     "episodeCount": 248,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio3/thebrew/10133_115.jpg"
     },
     {
@@ -1493,8 +1493,8 @@
      "title_zh": "Aubade",
      "title_en": "Aubade",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 348,
+     "latestDate": "2026-12-16",
+     "episodeCount": 349,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio4/Aubade/programme_photo_l.jpg"
     },
     {
@@ -1538,8 +1538,8 @@
      "title_zh": "Delight in a Bite 一時之選",
      "title_en": "Delight in a Bite 一時之選",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 350,
+     "latestDate": "2026-12-16",
+     "episodeCount": 351,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio4/delightinabite/programme_photo_l.jpg"
     },
     {
@@ -1565,8 +1565,8 @@
      "title_zh": "First Notes 由聆開始",
      "title_en": "First Notes 由聆開始",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 249,
+     "latestDate": "2026-12-16",
+     "episodeCount": 250,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio4/firstnotes/programme_photo_l.jpg"
     },
     {
@@ -1636,8 +1636,8 @@
      "title_zh": "Musical Exoticism (Repeat) 異國風情（重播）",
      "title_en": "Musical Exoticism (Repeat) 異國風情（重播）",
      "active": true,
-     "latestDate": "2026-12-09",
-     "episodeCount": 1,
+     "latestDate": "2026-12-16",
+     "episodeCount": 2,
      "logo": "https://webstatic.rthk.hk/assets/images/programme/radio4/musicalexoticism_r/12767_programme_slider_580354.jpg"
     },
     {
@@ -1654,8 +1654,8 @@
      "title_zh": "Night Music 長夜細聽",
      "title_en": "Night Music 長夜細聽",
      "active": true,
-     "latestDate": "2026-12-14",
-     "episodeCount": 347,
+     "latestDate": "2026-12-16",
+     "episodeCount": 348,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio4/nightmusic/programme_photo_l.jpg"
     },
     {
@@ -1663,8 +1663,8 @@
      "title_zh": "Nocturne 夜心曲",
      "title_en": "Nocturne 夜心曲",
      "active": true,
-     "latestDate": "2026-12-14",
-     "episodeCount": 248,
+     "latestDate": "2026-12-15",
+     "episodeCount": 249,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio4/nocturne/programme_photo_l.jpg"
     },
     {
@@ -1672,8 +1672,8 @@
      "title_zh": "Non-stop Classics 美樂無休",
      "title_en": "Non-stop Classics 美樂無休",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 249,
+     "latestDate": "2026-12-16",
+     "episodeCount": 250,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio4/NonstopClassics/programme_photo_l.jpg"
     },
     {
@@ -1690,8 +1690,8 @@
      "title_zh": "Reflections 晚禱",
      "title_en": "Reflections 晚禱",
      "active": true,
-     "latestDate": "2026-12-14",
-     "episodeCount": 248,
+     "latestDate": "2026-12-15",
+     "episodeCount": 249,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio4/Reflection/programme_photo_l.jpg"
     },
     {
@@ -2095,8 +2095,8 @@
      "title_zh": "戲曲之夜",
      "title_en": "戲曲之夜",
      "active": true,
-     "latestDate": "2026-12-13",
-     "episodeCount": 347,
+     "latestDate": "2026-12-15",
+     "episodeCount": 348,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio5/tconight/programme_photo_l.jpg"
     },
     {
@@ -2104,8 +2104,8 @@
      "title_zh": "戲曲天地",
      "title_en": "戲曲天地",
      "active": true,
-     "latestDate": "2026-12-14",
-     "episodeCount": 348,
+     "latestDate": "2026-12-15",
+     "episodeCount": 349,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio5/tco/programme_photo_l.jpg"
     },
     {
@@ -2131,8 +2131,8 @@
      "title_zh": "晚間新聞天地（與第一台聯播）",
      "title_en": "晚間新聞天地（與第一台聯播）",
      "active": true,
-     "latestDate": "2026-12-14",
-     "episodeCount": 348
+     "latestDate": "2026-12-15",
+     "episodeCount": 349
     },
     {
      "slug": "standbyme_2011",
@@ -2165,8 +2165,8 @@
      "title_zh": "清晨爽利",
      "title_en": "清晨爽利",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 301,
+     "latestDate": "2026-12-16",
+     "episodeCount": 302,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio5/hellosunrise/programme_photo_l.jpg"
     },
     {
@@ -2253,8 +2253,8 @@
      "title_zh": "自在早晨",
      "title_en": "自在早晨",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 249,
+     "latestDate": "2026-12-16",
+     "episodeCount": 250,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio5/relax_morning/programme_photo_l.jpg"
     },
     {
@@ -2271,8 +2271,8 @@
      "title_zh": "越夜粵精彩",
      "title_en": "越夜粵精彩",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 299,
+     "latestDate": "2026-12-16",
+     "episodeCount": 300,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio5/tcoexcitingnight/programme_photo_l.jpg"
     },
     {
@@ -2298,8 +2298,8 @@
      "title_zh": "香江暖流",
      "title_en": "香江暖流",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 249,
+     "latestDate": "2026-12-16",
+     "episodeCount": 250,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/radio5/elderly/programme_photo_l.jpg"
     },
     {
@@ -2378,8 +2378,8 @@
      "title_zh": "621新聞財經",
      "title_en": "621新聞財經",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 238,
+     "latestDate": "2026-12-16",
+     "episodeCount": 239,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/2022morningnewsfinance/programme_photo_l.jpg"
     },
     {
@@ -2575,8 +2575,8 @@
      "title_zh": "U秀幫",
      "title_en": "U秀幫",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 247,
+     "latestDate": "2026-12-16",
+     "episodeCount": 248,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/uxiubang/programme_photo_l.jpg"
     },
     {
@@ -2611,8 +2611,8 @@
      "title_zh": "午間新聞/財經",
      "title_en": "午間新聞/財經",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 248,
+     "latestDate": "2026-12-16",
+     "episodeCount": 249,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/noonnews/programme_photo_l.jpg"
     },
     {
@@ -2620,8 +2620,8 @@
      "title_zh": "夜媽媽心裡話",
      "title_en": "夜媽媽心裡話",
      "active": true,
-     "latestDate": "2026-12-14",
-     "episodeCount": 198,
+     "latestDate": "2026-12-15",
+     "episodeCount": 199,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/2022dreamalittledream/programme_photo_l.jpg"
     },
     {
@@ -2629,8 +2629,8 @@
      "title_zh": "好Young音樂",
      "title_en": "好Young音樂",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 249,
+     "latestDate": "2026-12-16",
+     "episodeCount": 250,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/2024youngmusic/11184_115.jpg"
     },
     {
@@ -2664,8 +2664,8 @@
      "title_zh": "寰聽世界",
      "title_en": "寰聽世界",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 249,
+     "latestDate": "2026-12-16",
+     "episodeCount": 250,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/huantingshijie/programme_photo_l.jpg"
     },
     {
@@ -2682,8 +2682,8 @@
      "title_zh": "新紫荊廣場",
      "title_en": "新紫荊廣場",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 247,
+     "latestDate": "2026-12-16",
+     "episodeCount": 248,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/xinzijingguangchang/programme_photo_l.jpg"
     },
     {
@@ -2700,8 +2700,8 @@
      "title_zh": "晨光第一線（與第二台聯播）",
      "title_en": "晨光第一線（與第二台聯播）",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 249,
+     "latestDate": "2026-12-16",
+     "episodeCount": 250,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/morningsuite/programme_photo_l.jpg"
     },
     {
@@ -2718,8 +2718,8 @@
      "title_zh": "月夜樂逍遙",
      "title_en": "月夜樂逍遙",
      "active": true,
-     "latestDate": "2026-12-13",
-     "episodeCount": 347,
+     "latestDate": "2026-12-15",
+     "episodeCount": 348,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/MoonlightDejavu1/programme_photo_l.jpg"
     },
     {
@@ -2754,8 +2754,8 @@
      "title_zh": "輕談淺唱不夜天（與第二台聯播）",
      "title_en": "輕談淺唱不夜天（與第二台聯播）",
      "active": true,
-     "latestDate": "2026-12-15",
-     "episodeCount": 348,
+     "latestDate": "2026-12-16",
+     "episodeCount": 349,
      "logo": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/keepuco/programme_photo_l.jpg"
     },
     {
@@ -3007,7 +3007,7 @@
    "name_en": "Metro Finance",
    "freq": "104",
    "earliestDate": "2026-09-01",
-   "latestDate": "2026-12-15",
+   "latestDate": "2026-12-16",
    "streamTemplate": "https://arch.metroradio.hk/{freq}/{date}/{freq}_{datetime}.mp3",
    "segmentMinutes": 30
   },
@@ -3019,7 +3019,7 @@
    "name_en": "Metro Info",
    "freq": "997",
    "earliestDate": "2026-09-01",
-   "latestDate": "2026-12-15",
+   "latestDate": "2026-12-16",
    "streamTemplate": "https://arch.metroradio.hk/{freq}/{date}/{freq}_{datetime}.mp3",
    "segmentMinutes": 30
   },
@@ -3031,7 +3031,7 @@
    "name_en": "Metro Plus",
    "freq": "1044",
    "earliestDate": "2026-09-01",
-   "latestDate": "2026-12-15",
+   "latestDate": "2026-12-16",
    "streamTemplate": "https://arch.metroradio.hk/{freq}/{date}/{freq}_{datetime}.mp3",
    "segmentMinutes": 30
   }

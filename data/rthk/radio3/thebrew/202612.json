@@ -1,12 +1,25 @@
 {
  "episodes": [
   {
+   "date": "2026-12-16",
+   "id": "1146064",
+   "parts": [
+    "足本 Full (HKT 12:05 - 14:00)",
+    "第一部份 Part 1 (HKT 12:05 - 13:00)",
+    "第二部份 Part 2 (HKT 13:15 - 14:00)"
+   ],
+   "title": "Philippe Dova - RTL France / Paul Archibald - Classical Music"
+  },
+  {
    "date": "2026-12-15",
    "id": "1145859",
    "parts": [
     "足本 Full (HKT 12:05 - 14:00)",
     "第一部份 Part 1 (HKT 12:05 - 13:00)",
-    "第二部份 Part 2 (HKT 13:15 - 14:00)"
+    "第二部份 Part 2 (HKT 13:15 - 14:00)",
+    "Morris Miselowski - Biz futurist",
+    "Jarrod Watt - Aussie news",
+    "Doug Woodring - Ocean Recovery Alliance"
    ],
    "title": "Morris Miselowski - Biz futurist / Jarrod Watt - Aussie news / Doug Woodring - Ocean Recovery Alliance"
   },
@@ -134,5 +147,5 @@
    "title": "Morris Miselowski - Live from Melbourne / Jarrod Watt - Aussie news / Fiona Hawthorne - Drawing on the Inside"
   }
  ],
- "fetchedAt": "2026-12-15"
+ "fetchedAt": "2026-12-16"
 }

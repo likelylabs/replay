@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-16",
+   "id": "1146076",
+   "parts": [
+    "足本 Full (HKT 14:00 - 15:00)"
+   ],
+   "title": "Musical Exoticism (Repeat) 異國風情（重播）"
+  },
+  {
    "date": "2026-12-09",
    "id": "1144652",
    "parts": [
@@ -9,5 +17,5 @@
    "title": "Musical Exoticism (Repeat) 異國風情（重播）"
   }
  ],
- "fetchedAt": "2026-12-15"
+ "fetchedAt": "2026-12-16"
 }

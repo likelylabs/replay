@@ -1,6 +1,35 @@
 {
  "episodes": [
   {
+   "date": "2026-12-16",
+   "id": "1146060",
+   "parts": [
+    "足本 Full (HKT 06:30 - 08:00)",
+    "第一部份 Part 1 (HKT 06:30 - 07:00)",
+    "第二部份 Part 2 (HKT 07:00 - 08:00)",
+    "President Xi and Trump meet over dinner",
+    "President Xi tells Burnham mutual respect is key",
+    "Trump rejects global efforts to restrict AI",
+    "International commerce chamber set on HK finance hub",
+    "Local appliances donation system hacked: EPD",
+    "John Lee hails record number of non-local firms in HK",
+    "Warner Cheuk calls for better cybersecurity awareness",
+    "eClass system goes offline after 'malicious attack'",
+    "HK to welcome 2027 with largest-ever fireworks display",
+    "Unions body suggests 4pc pay rise for workers",
+    "China's industrial output maintains growth for 2026",
+    "Parents urged to set clear screen-time limits for kids",
+    "Central govt upholds 'one country, two systems'",
+    "'New AI-tech enables earlier autism detection'",
+    "Shipping body hopes to lead green revolution",
+    "Psych help 'key to cutting inmates' reoffending rates'",
+    "ROK-born twin pandas returning to China",
+    "Russia and Ukraine in major prisoner swap",
+    "City crush Bradford to reach League Cup semis"
+   ],
+   "title": "Wednesday"
+  },
+  {
    "date": "2026-12-15",
    "id": "1145855",
    "parts": [
@@ -282,5 +311,5 @@
    "title": "Tuesday"
   }
  ],
- "fetchedAt": "2026-12-15"
+ "fetchedAt": "2026-12-16"
 }

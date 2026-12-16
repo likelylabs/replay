@@ -1,6 +1,18 @@
 {
  "episodes": [
   {
+   "date": "2026-12-16",
+   "id": "1146062",
+   "parts": [
+    "足本 Full (HKT 09:05 - 10:00)",
+    "Chinese Medicine Hospital launched 24/7 inpatient services",
+    "CityUHK's new scholarship",
+    "Study on overspending among primary pupils",
+    "Consumer Council launched the CHOICE mobile app"
+   ],
+   "title": "Chinese Medicine Hospital launched 24/7 inpatient services / CityUHK's new scholarship / Study on overspending among primary pupils / Consumer Council launched the CHOICE mobile app"
+  },
+  {
    "date": "2026-12-15",
    "id": "1145857",
    "parts": [
@@ -127,5 +139,5 @@
    "title": "US new tariffs / CityU study on fructose and cancer / EdUHK develops health coach mobile app"
   }
  ],
- "fetchedAt": "2026-12-15"
+ "fetchedAt": "2026-12-16"
 }

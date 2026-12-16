@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-16",
+   "id": "1137126",
+   "parts": [
+    "第一部份 Part 1 (HKT 15:00 - 16:00)"
+   ],
+   "title": "Lausanne Chamber Orchestra:  Sunwook Kim and Mao Fujita"
+  },
+  {
    "date": "2026-12-15",
    "id": "1137122",
    "parts": [
@@ -91,5 +99,5 @@
    "title": "Giovanni Sollima Plays Bach"
   }
  ],
- "fetchedAt": "2026-12-15"
+ "fetchedAt": "2026-12-16"
 }

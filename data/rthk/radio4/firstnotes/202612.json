@@ -1,6 +1,16 @@
 {
  "episodes": [
   {
+   "date": "2026-12-16",
+   "id": "1146074",
+   "parts": [
+    "足本 Full (HKT 08:05 - 10:00)",
+    "第一部份 Part 1 (HKT 08:05 - 09:00)",
+    "第二部份 Part 2 (HKT 09:05 - 10:00)"
+   ],
+   "title": "First Notes 由聆開始 / Today's Playlist: Festive Season"
+  },
+  {
    "date": "2026-12-15",
    "id": "1145869",
    "parts": [
@@ -114,5 +124,5 @@
    "title": "First Notes 由聆開始"
   }
  ],
- "fetchedAt": "2026-12-15"
+ "fetchedAt": "2026-12-16"
 }
