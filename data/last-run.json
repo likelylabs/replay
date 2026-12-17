@@ -6,35 +6,35 @@
  "budget": 2500,
  "enumerated": 438,
  "failures": 0,
- "finishedAt": "2026-12-17T09:19:57+08:00",
- "logo_checked": 1,
+ "finishedAt": "2026-12-18T07:17:19+08:00",
+ "logo_checked": 0,
  "logo_deferred": 0,
- "logo_probes": 1,
+ "logo_probes": 0,
  "logo_small": 280,
  "logo_upgraded": 256,
  "meta_refreshed": 25,
  "metro": {
-  "104": "2026-09-01..2026-12-17",
-  "1044": "2026-09-01..2026-12-17",
-  "997": "2026-09-01..2026-12-17"
+  "104": "2026-09-11..2026-12-18",
+  "1044": "2026-09-11..2026-12-18",
+  "997": "2026-09-11..2026-12-18"
  },
  "metro_segment_sec": {
   "104": 1791.1,
   "1044": 1791.5,
-  "997": 1791.3
+  "997": 1791.5
  },
  "month_failures": 0,
  "months_fetched": 876,
  "months_pruned": 0,
  "playable_failures": 0,
- "playable_probes": 73,
+ "playable_probes": 90,
  "programmes_known": 438,
- "requests": 1264,
- "seconds": 1297,
+ "requests": 1285,
+ "seconds": 1321,
  "sitemap_programmes": 295,
  "spot_checks": 12,
  "spot_misses": 0,
- "startedAt": "2026-12-17T08:58:20+08:00",
+ "startedAt": "2026-12-18T06:55:18+08:00",
  "unplayable_programmes": [
   "radio5/hktoday"
  ],

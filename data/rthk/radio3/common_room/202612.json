@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-17",
+   "id": "1146274",
+   "parts": [
+    "足本 Full (HKT 21:05 - 22:00)"
+   ],
+   "title": "Open Space - Iu Shan School"
+  },
+  {
    "date": "2026-12-16",
    "id": "1146070",
    "parts": [
@@ -97,5 +105,5 @@
    "title": "Special Open Space - “We Write ‧ We Sing” Music Competition"
   }
  ],
- "fetchedAt": "2026-12-17"
+ "fetchedAt": "2026-12-18"
 }

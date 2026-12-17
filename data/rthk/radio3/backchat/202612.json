@@ -1,6 +1,17 @@
 {
  "episodes": [
   {
+   "date": "2026-12-17",
+   "id": "1146266",
+   "parts": [
+    "足本 Full (HKT 09:05 - 10:00)",
+    "UK Parliament restoration plan",
+    "HKUST develops \"smart floss\"",
+    "G20 Leaders’ Summit 2026"
+   ],
+   "title": "UK Parliament restoration plan / HKUST develops \"smart floss\" / G20 Leaders’ Summit 2026"
+  },
+  {
    "date": "2026-12-16",
    "id": "1146062",
    "parts": [
@@ -139,5 +150,5 @@
    "title": "US new tariffs / CityU study on fructose and cancer / EdUHK develops health coach mobile app"
   }
  ],
- "fetchedAt": "2026-12-17"
+ "fetchedAt": "2026-12-18"
 }
