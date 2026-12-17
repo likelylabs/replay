@@ -1,6 +1,17 @@
 {
  "episodes": [
   {
+   "date": "2026-12-16",
+   "id": "1146067",
+   "parts": [
+    "足本 Full (HKT 17:05 - 18:00)",
+    "Business and Markets Discussion",
+    "Mohammed Al Tamami - Exporting to the Gulf",
+    "Stephanie Leung - Dollar Cost Averaging"
+   ],
+   "title": "The Close"
+  },
+  {
    "date": "2026-12-15",
    "id": "1145862",
    "parts": [
@@ -123,5 +134,5 @@
    "title": "The Close"
   }
  ],
- "fetchedAt": "2026-12-16"
+ "fetchedAt": "2026-12-17"
 }

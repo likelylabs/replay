@@ -1,6 +1,16 @@
 {
  "episodes": [
   {
+   "date": "2026-12-17",
+   "id": "1146264",
+   "parts": [
+    "足本 Full (HKT 06:30 - 08:00)",
+    "第一部份 Part 1 (HKT 06:30 - 07:00)",
+    "第二部份 Part 2 (HKT 07:00 - 08:00)"
+   ],
+   "title": "Hong Kong Today"
+  },
+  {
    "date": "2026-12-16",
    "id": "1146060",
    "parts": [
@@ -311,5 +321,5 @@
    "title": "Tuesday"
   }
  ],
- "fetchedAt": "2026-12-16"
+ "fetchedAt": "2026-12-17"
 }

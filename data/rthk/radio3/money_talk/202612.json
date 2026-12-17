@@ -1,6 +1,11 @@
 {
  "episodes": [
   {
+   "date": "2026-12-17",
+   "id": "1146265",
+   "title": "Money Talk"
+  },
+  {
    "date": "2026-12-16",
    "id": "1146061",
    "parts": [
@@ -133,5 +138,5 @@
    "title": "Money Talk"
   }
  ],
- "fetchedAt": "2026-12-16"
+ "fetchedAt": "2026-12-17"
 }

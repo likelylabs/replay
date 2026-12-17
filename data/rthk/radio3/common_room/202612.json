@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-16",
+   "id": "1146070",
+   "parts": [
+    "足本 Full (HKT 21:05 - 22:00)"
+   ],
+   "title": "Power Up Your English 4.0 - \"Bite off more than you can chew\""
+  },
+  {
    "date": "2026-12-15",
    "id": "1145865",
    "parts": [
@@ -89,5 +97,5 @@
    "title": "Special Open Space - “We Write ‧ We Sing” Music Competition"
   }
  ],
- "fetchedAt": "2026-12-16"
+ "fetchedAt": "2026-12-17"
 }
