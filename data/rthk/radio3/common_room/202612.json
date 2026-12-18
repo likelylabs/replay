@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-18",
+   "id": "1146540",
+   "parts": [
+    "足本 Full (HKT 21:05 - 22:00)"
+   ],
+   "title": "In the Common Room"
+  },
+  {
    "date": "2026-12-17",
    "id": "1146274",
    "parts": [
@@ -105,5 +113,5 @@
    "title": "Special Open Space - “We Write ‧ We Sing” Music Competition"
   }
  ],
- "fetchedAt": "2026-12-18"
+ "fetchedAt": "2026-12-19"
 }

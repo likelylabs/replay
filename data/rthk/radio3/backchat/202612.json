@@ -1,6 +1,18 @@
 {
  "episodes": [
   {
+   "date": "2026-12-18",
+   "id": "1146532",
+   "parts": [
+    "足本 Full (HKT 09:05 - 10:00)",
+    "Think tank's proposal on promoting community sports",
+    "HKU vegetation resilience study",
+    "HK saw record-high numbers of non-local companies and start-ups",
+    "PolyU established Department of Architecture"
+   ],
+   "title": "Think tank's proposal on promoting community sports / HKU vegetation resilience study / HK saw record-high numbers of non-local companies and start-ups / PolyU established Department of Architecture"
+  },
+  {
    "date": "2026-12-17",
    "id": "1146266",
    "parts": [
@@ -150,5 +162,5 @@
    "title": "US new tariffs / CityU study on fructose and cancer / EdUHK develops health coach mobile app"
   }
  ],
- "fetchedAt": "2026-12-18"
+ "fetchedAt": "2026-12-19"
 }
