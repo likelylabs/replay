@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-20",
+   "id": "1145177",
+   "parts": [
+    "足本 Full (HKT 12:05 - 13:00)"
+   ],
+   "title": "Church Service from Union Church Hong Kong"
+  },
+  {
    "date": "2026-12-13",
    "id": "1143793",
    "parts": [
@@ -17,5 +25,5 @@
    "title": "Studio broadcast: World AIDS Day"
   }
  ],
- "fetchedAt": "2026-12-20"
+ "fetchedAt": "2026-12-21"
 }

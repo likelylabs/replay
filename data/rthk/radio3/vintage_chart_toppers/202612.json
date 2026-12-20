@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-20",
+   "id": "1146661",
+   "parts": [
+    "足本 Full (HKT 08:30 - 09:00)"
+   ],
+   "title": "Christmas Chart Toppers."
+  },
+  {
    "date": "2026-12-13",
    "id": "1145218",
    "parts": [
@@ -17,5 +25,5 @@
    "title": "Clodhopper"
   }
  ],
- "fetchedAt": "2026-12-20"
+ "fetchedAt": "2026-12-21"
 }

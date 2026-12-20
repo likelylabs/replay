@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-20",
+   "id": "1127963",
+   "parts": [
+    "足本 Full (HKT 21:05 - 22:00)"
+   ],
+   "title": "EP12: First Step to Counselling"
+  },
+  {
    "date": "2026-12-13",
    "id": "1127962",
    "parts": [
@@ -17,5 +25,5 @@
    "title": "EP10: Rest to Recharge Mental Health"
   }
  ],
- "fetchedAt": "2026-12-20"
+ "fetchedAt": "2026-12-21"
 }

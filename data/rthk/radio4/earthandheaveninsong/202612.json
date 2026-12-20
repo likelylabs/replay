@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-20",
+   "id": "1146947",
+   "parts": [
+    "足本 Full (HKT 11:05 - 12:00)"
+   ],
+   "title": "Earth and Heaven in Song 天地頌歌"
+  },
+  {
    "date": "2026-12-13",
    "id": "1145486",
    "parts": [
@@ -17,5 +25,5 @@
    "title": "Earth and Heaven in Song 天地頌歌"
   }
  ],
- "fetchedAt": "2026-12-20"
+ "fetchedAt": "2026-12-21"
 }

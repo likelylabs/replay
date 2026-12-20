@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-20",
+   "id": "1146945",
+   "parts": [
+    "足本 Full (HKT 09:05 - 10:00)"
+   ],
+   "title": "Musical Exoticism 異國風情"
+  },
+  {
    "date": "2026-12-13",
    "id": "1145484",
    "parts": [
@@ -17,5 +25,5 @@
    "title": "Musical Exoticism 異國風情"
   }
  ],
- "fetchedAt": "2026-12-20"
+ "fetchedAt": "2026-12-21"
 }

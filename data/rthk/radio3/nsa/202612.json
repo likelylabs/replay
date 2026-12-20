@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-20",
+   "id": "1146940",
+   "parts": [
+    "足本 Full (HKT 21:05 - 22:00)"
+   ],
+   "title": "Network South Asia"
+  },
+  {
    "date": "2026-12-13",
    "id": "1145479",
    "parts": [
@@ -17,5 +25,5 @@
    "title": "Network South Asia"
   }
  ],
- "fetchedAt": "2026-12-20"
+ "fetchedAt": "2026-12-21"
 }
