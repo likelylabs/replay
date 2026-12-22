@@ -1,12 +1,20 @@
 {
  "episodes": [
   {
+   "date": "2026-12-21",
+   "id": "1147071",
+   "parts": [
+    "足本 Full (HKT 21:05 - 22:00)"
+   ],
+   "title": "Savvy Earth Savers - Mushrooms"
+  },
+  {
    "date": "2026-12-18",
    "id": "1146540",
    "parts": [
     "足本 Full (HKT 21:05 - 22:00)"
    ],
-   "title": "In the Common Room"
+   "title": "SportsFix - Claire Nesbitt"
   },
   {
    "date": "2026-12-17",
@@ -113,5 +121,5 @@
    "title": "Special Open Space - “We Write ‧ We Sing” Music Competition"
   }
  ],
- "fetchedAt": "2026-12-21"
+ "fetchedAt": "2026-12-22"
 }

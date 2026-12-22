@@ -1,6 +1,17 @@
 {
  "episodes": [
   {
+   "date": "2026-12-21",
+   "id": "1146626",
+   "parts": [
+    "足本 Full (HKT 08:05 - 10:00)",
+    "第一部份 Part 1 (HKT 08:05 - 09:00)",
+    "第二部份 Part 2 (HKT 09:05 - 10:00)",
+    "First Notes Connect: Alon Goldstein (Part 2)"
+   ],
+   "title": "First Notes 由聆開始 / First Notes Connect: Alon Goldstein (Part 2)"
+  },
+  {
    "date": "2026-12-18",
    "id": "1146544",
    "parts": [
@@ -146,5 +157,5 @@
    "title": "First Notes 由聆開始"
   }
  ],
- "fetchedAt": "2026-12-21"
+ "fetchedAt": "2026-12-22"
 }

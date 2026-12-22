@@ -1,6 +1,52 @@
 {
  "episodes": [
   {
+   "date": "2026-12-22",
+   "id": "1147385",
+   "parts": [
+    "足本 Full (HKT 06:30 - 08:00)",
+    "第一部份 Part 1 (HKT 06:30 - 07:00)",
+    "第二部份 Part 2 (HKT 07:00 - 08:00)",
+    "President Xi fully affirms Hong Kong's work",
+    "'Xi asks SAR to devote efforts to Tai Po fire reforms'",
+    "HKEX monitoring hack, rogue trades at brokerage",
+    "Doctor warns of rising flu threat in cold weather",
+    "'Elderly care homes complaints mostly about fees'",
+    "Official says positive feedback on Kai Tak system",
+    "Surge in students using social media and smartphones",
+    "Malaysia PM says government strong despite BN threat",
+    "Several killed in Gaza as Israel PM heads to US",
+    "Philippines set to name new vice president",
+    "Lebanon authorities make arrests over 2020 explosion",
+    "Villa up to seventh after victory away to Chelsea"
+   ],
+   "title": "Tuesday"
+  },
+  {
+   "date": "2026-12-21",
+   "id": "1147061",
+   "parts": [
+    "足本 Full (HKT 06:30 - 08:00)",
+    "第一部份 Part 1 (HKT 06:30 - 07:00)",
+    "第二部份 Part 2 (HKT 07:00 - 08:00)",
+    "Observatory warns of possible icy conditions",
+    "More cyberattacks ahead, HKPC warns",
+    "New harbour experience lined up for festivals: FS",
+    "'Better protection from toxic chemicals needed'",
+    "Think tank urges extended hours for fitness rooms",
+    "Expert explains how Jepa works",
+    "Domestic workers body grateful for Operation Santa Claus",
+    "Burnham's Lords plan aims for elected chamber",
+    "Ukraine says it hit Russian bridge to Crimea",
+    "Pope Leo hopeful of Ukraine-Russia Christmas ceasefire",
+    "At least two killed after Lebanon anti-government rally",
+    "French FM condemns Israeli settler violence in West Bank",
+    "Iran declares government shutdown to save energy",
+    "Alphabet reports paying US$362m in EＵ taxes"
+   ],
+   "title": "Monday"
+  },
+  {
    "date": "2026-12-18",
    "id": "1146530",
    "parts": [
@@ -365,5 +411,5 @@
    "title": "Tuesday"
   }
  ],
- "fetchedAt": "2026-12-21"
+ "fetchedAt": "2026-12-22"
 }

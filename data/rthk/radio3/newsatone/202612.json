@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-21",
+   "id": "1147066",
+   "parts": [
+    "足本 Full (HKT 13:00 - 13:20)"
+   ],
+   "title": "News at One"
+  },
+  {
    "date": "2026-12-20",
    "id": "1146933",
    "parts": [
@@ -161,5 +169,5 @@
    "title": "News at One"
   }
  ],
- "fetchedAt": "2026-12-21"
+ "fetchedAt": "2026-12-22"
 }

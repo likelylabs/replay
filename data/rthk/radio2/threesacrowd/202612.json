@@ -1,12 +1,23 @@
 {
  "episodes": [
   {
+   "date": "2026-12-21",
+   "id": "1147053",
+   "parts": [
+    "足本 Full (HKT 15:04 - 17:00)",
+    "第一部份 Part 1 (HKT 15:04 - 16:00)",
+    "第二部份 Part 2 (HKT 16:04 - 17:00)"
+   ],
+   "title": "廣播道大王:北半球最冷小鎮 - 奧伊米亞康 + 圍爐廢噏 - 天頤 + 梓豪小小說 + 《西西柯弗斯》余常滿篇 EP14 交換禮物"
+  },
+  {
    "date": "2026-12-18",
    "id": "1146522",
    "parts": [
     "足本 Full (HKT 15:00 - 17:00)",
     "第一部份 Part 1 (HKT 15:04 - 16:00)",
-    "第二部份 Part 2 (HKT 16:04 - 17:00)"
+    "第二部份 Part 2 (HKT 16:04 - 17:00)",
+    "展翅飛躍創未來: 第四集 Flying with YETP for a brighter future: episode 4"
    ],
    "title": "Search Engine :Mike 曾比特 \"Rerouting\" ! 轉新公司後第一張大碟!｜2026 展翅飛躍創未來 EP 4"
   },
@@ -56,7 +67,8 @@
    "parts": [
     "足本 Full (HKT 15:00 - 17:00)",
     "第一部份 Part 1 (HKT 15:04 - 16:00)",
-    "第二部份 Part 2 (HKT 16:04 - 17:00)"
+    "第二部份 Part 2 (HKT 16:04 - 17:00)",
+    "展翅飛躍創未來: 第三集 Flying with YETP for a brighter future: episode 3"
    ],
    "title": "Search Engine :妹豬代言人Candy 王家晴｜2026 展翅飛躍創未來 EP 3"
   },
@@ -142,5 +154,5 @@
    "title": "星期二...靈靈異...唔小心踢到祭品..."
   }
  ],
- "fetchedAt": "2026-12-21"
+ "fetchedAt": "2026-12-22"
 }

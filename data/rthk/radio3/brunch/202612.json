@@ -1,14 +1,28 @@
 {
  "episodes": [
   {
+   "date": "2026-12-21",
+   "id": "1147064",
+   "parts": [
+    "足本 Full (HKT 10:05 - 12:00)",
+    "第一部份 Part 1 (HKT 10:05 - 11:00)",
+    "第二部份 Part 2 (HKT 11:05 - 12:00)",
+    "Operation Santa Claus",
+    "Stefan Hammond - More Sex, Better Zen, Faster Bullets: The Encyclopedia of Hong Kong Film"
+   ],
+   "title": "Operation Santa Claus / Stefan Hammond - More Sex, Better Zen, Faster Bullets: The Encyclopedia of Hong Kong Film"
+  },
+  {
    "date": "2026-12-18",
    "id": "1146533",
    "parts": [
     "足本 Full (HKT 10:05 - 12:00)",
     "第一部份 Part 1 (HKT 10:05 - 11:00)",
-    "第二部份 Part 2 (HKT 11:05 - 12:00)"
+    "第二部份 Part 2 (HKT 11:05 - 12:00)",
+    "Operation Santa Claus",
+    "Anastasia Koss - Christmas song"
    ],
-   "title": "Brunch"
+   "title": "Operation Santa Claus / Anastasia Koss -  Christmas song"
   },
   {
    "date": "2026-12-17",
@@ -167,5 +181,5 @@
    "title": "Chris Wan Feng - All things art and culture in Hong Kong / Raphael Blet - The Bright Side"
   }
  ],
- "fetchedAt": "2026-12-21"
+ "fetchedAt": "2026-12-22"
 }
