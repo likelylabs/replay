@@ -1,6 +1,18 @@
 {
  "episodes": [
   {
+   "date": "2026-12-22",
+   "id": "1147387",
+   "parts": [
+    "足本 Full (HKT 09:05 - 10:00)",
+    "Emergency Alert System test",
+    "Vaccination rates among cardiovascular patients",
+    "Sleep disorder study",
+    "Neon sign craftsmanship course"
+   ],
+   "title": "Emergency Alert System test / Vaccination rates among cardiovascular patients / Sleep disorder study / Neon sign craftsmanship course"
+  },
+  {
    "date": "2026-12-21",
    "id": "1147063",
    "parts": [
@@ -174,5 +186,5 @@
    "title": "US new tariffs / CityU study on fructose and cancer / EdUHK develops health coach mobile app"
   }
  ],
- "fetchedAt": "2026-12-22"
+ "fetchedAt": "2026-12-23"
 }
