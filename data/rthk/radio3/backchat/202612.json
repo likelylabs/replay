@@ -1,6 +1,18 @@
 {
  "episodes": [
   {
+   "date": "2026-12-23",
+   "id": "1147652",
+   "parts": [
+    "足本 Full (HKT 09:05 - 10:00)",
+    "Primary Healthcare Commission to launch new elderly wellness services",
+    "Labour union salary trend and expectations survey",
+    "Youth loneliness survey",
+    "Hong Kong Society of Authorized Persons launch"
+   ],
+   "title": "Primary Healthcare Commission to launch new elderly wellness services / Labour union salary trend and expectations survey / Youth loneliness survey / Hong Kong Society of Authorized Persons launch"
+  },
+  {
    "date": "2026-12-22",
    "id": "1147387",
    "parts": [
@@ -186,5 +198,5 @@
    "title": "US new tariffs / CityU study on fructose and cancer / EdUHK develops health coach mobile app"
   }
  ],
- "fetchedAt": "2026-12-23"
+ "fetchedAt": "2026-12-24"
 }

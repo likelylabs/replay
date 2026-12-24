@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-23",
+   "id": "1147662",
+   "parts": [
+    "足本 Full (HKT 23:00 - 23:20)"
+   ],
+   "title": "News at Eleven"
+  },
+  {
    "date": "2026-12-22",
    "id": "1147397",
    "parts": [
@@ -177,5 +185,5 @@
    "title": "News at Eleven"
   }
  ],
- "fetchedAt": "2026-12-23"
+ "fetchedAt": "2026-12-24"
 }

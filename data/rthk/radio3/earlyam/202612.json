@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-24",
+   "id": "1147895",
+   "parts": [
+    "足本 Full (HKT 06:05 - 06:35)"
+   ],
+   "title": "Early AM"
+  },
+  {
    "date": "2026-12-23",
    "id": "1147649",
    "parts": [
@@ -137,5 +145,5 @@
    "title": "Early AM"
   }
  ],
- "fetchedAt": "2026-12-23"
+ "fetchedAt": "2026-12-24"
 }

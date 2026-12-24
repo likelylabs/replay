@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-23",
+   "id": "1147660",
+   "parts": [
+    "足本 Full (HKT 21:05 - 22:00)"
+   ],
+   "title": "Power Up Your English 4.0 - \"Don't judge a book by its cover\""
+  },
+  {
    "date": "2026-12-22",
    "id": "1147395",
    "parts": [
@@ -129,5 +137,5 @@
    "title": "Special Open Space - “We Write ‧ We Sing” Music Competition"
   }
  ],
- "fetchedAt": "2026-12-23"
+ "fetchedAt": "2026-12-24"
 }

@@ -1,6 +1,17 @@
 {
  "episodes": [
   {
+   "date": "2026-12-23",
+   "id": "1147651",
+   "parts": [
+    "足本 Full (HKT 08:03 - 09:00)",
+    "Business and Market Discussion",
+    "Your Money",
+    "View from the Semiconductor Sector"
+   ],
+   "title": "Money Talk"
+  },
+  {
    "date": "2026-12-22",
    "id": "1147386",
    "parts": [
@@ -177,5 +188,5 @@
    "title": "Money Talk"
   }
  ],
- "fetchedAt": "2026-12-23"
+ "fetchedAt": "2026-12-24"
 }

@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-23",
+   "id": "1147220",
+   "parts": [
+    "足本 Full (HKT 18:05 - 18:23)"
+   ],
+   "title": "Voce Continuo《Faire is the Heaven》音樂會"
+  },
+  {
    "date": "2026-12-22",
    "id": "1147403",
    "parts": [
@@ -129,5 +137,5 @@
    "title": "香港國際合唱薈萃"
   }
  ],
- "fetchedAt": "2026-12-23"
+ "fetchedAt": "2026-12-24"
 }
