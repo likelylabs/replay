@@ -1,6 +1,16 @@
 {
  "episodes": [
   {
+   "date": "2026-12-24",
+   "id": "1147815",
+   "parts": [
+    "足本 Full (HKT 08:05 - 10:00)",
+    "第一部份 Part 1 (HKT 08:05 - 09:00)",
+    "第二部份 Part 2 (HKT 09:05 - 10:00)"
+   ],
+   "title": "First Notes (Special edition): Christmas Eve Unwrapped 由聆開始（特別版）：平安夜環球盲盒 / Today's Playlist: Global Joy"
+  },
+  {
    "date": "2026-12-23",
    "id": "1147664",
    "parts": [
@@ -179,5 +189,5 @@
    "title": "First Notes 由聆開始"
   }
  ],
- "fetchedAt": "2026-12-24"
+ "fetchedAt": "2026-12-25"
 }

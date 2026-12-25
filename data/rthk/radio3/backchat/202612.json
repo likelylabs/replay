@@ -1,6 +1,18 @@
 {
  "episodes": [
   {
+   "date": "2026-12-24",
+   "id": "1147898",
+   "parts": [
+    "足本 Full (HKT 09:05 - 10:00)",
+    "DSE anti-cheating measures",
+    "Christmas holiday health tips",
+    "Universities created soft meal platform",
+    "Christmas spending trends among couples"
+   ],
+   "title": "DSE anti-cheating measures / Christmas holiday health tips / Universities created soft meal platform / Christmas spending trends among couples"
+  },
+  {
    "date": "2026-12-23",
    "id": "1147652",
    "parts": [
@@ -198,5 +210,5 @@
    "title": "US new tariffs / CityU study on fructose and cancer / EdUHK develops health coach mobile app"
   }
  ],
- "fetchedAt": "2026-12-24"
+ "fetchedAt": "2026-12-25"
 }

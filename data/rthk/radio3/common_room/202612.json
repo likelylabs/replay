@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-24",
+   "id": "1147906",
+   "parts": [
+    "足本 Full (HKT 21:05 - 22:00)"
+   ],
+   "title": "Open Space - Po Leung Kuk Tin Ka Ping Millennium Primary School"
+  },
+  {
    "date": "2026-12-23",
    "id": "1147660",
    "parts": [
@@ -137,5 +145,5 @@
    "title": "Special Open Space - “We Write ‧ We Sing” Music Competition"
   }
  ],
- "fetchedAt": "2026-12-24"
+ "fetchedAt": "2026-12-25"
 }

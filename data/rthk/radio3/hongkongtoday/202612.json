@@ -1,6 +1,31 @@
 {
  "episodes": [
   {
+   "date": "2026-12-24",
+   "id": "1147896",
+   "parts": [
+    "足本 Full (HKT 06:30 - 08:00)",
+    "第一部份 Part 1 (HKT 06:30 - 07:00)",
+    "第二部份 Part 2 (HKT 07:00 - 08:00)",
+    "Lai Ka-ying to share space experience with HK youth",
+    "Govt proposes licensing regime for claw machines",
+    "'Authorities ready for massive holiday travel rush'",
+    "Church leaders voice AI concerns in Christmas messages",
+    "Cathay to cut fuel surcharges by up to 18pc",
+    "'Skull found in sludge likely belongs to missing man'",
+    "Flu bout leaves unvaccinated three-year-old critical",
+    "Unregistered weight-loss injections seized in Tuen Mun",
+    "Early screening for elderly to stem functional decline",
+    "'Only a small number involved in building misconduct'",
+    "Phenomenally Group benefits from Operation Santa Claus",
+    "Russia promises to adhere to Christmas ceasefire",
+    "Myanmar to stop military operations during brief ceasefire",
+    "Hezbollah steps up protests against government",
+    "Ronaldo closer to 1,000 as Al Nasser win Super Cup"
+   ],
+   "title": "Thursday"
+  },
+  {
    "date": "2026-12-23",
    "id": "1147650",
    "parts": [
@@ -436,5 +461,5 @@
    "title": "Tuesday"
   }
  ],
- "fetchedAt": "2026-12-24"
+ "fetchedAt": "2026-12-25"
 }

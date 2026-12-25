@@ -1,6 +1,17 @@
 {
  "episodes": [
   {
+   "date": "2026-12-24",
+   "id": "1147903",
+   "parts": [
+    "足本 Full (HKT 17:05 - 18:00)",
+    "Business and Markets Discussion",
+    "Karen Starkey - Toy Trends for Christmas",
+    "Fabiana Ochoa - Hong Kong's IPO Market"
+   ],
+   "title": "The Close"
+  },
+  {
    "date": "2026-12-23",
    "id": "1147657",
    "parts": [
@@ -186,5 +197,5 @@
    "title": "The Close"
   }
  ],
- "fetchedAt": "2026-12-24"
+ "fetchedAt": "2026-12-25"
 }
