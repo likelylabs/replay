@@ -1,6 +1,16 @@
 {
  "episodes": [
   {
+   "date": "2026-12-25",
+   "id": "1148129",
+   "parts": [
+    "足本 Full (HKT 17:04 - 19:00)",
+    "第一部份 Part 1 (HKT 17:04 - 18:00)",
+    "第二部份 Part 2 (HKT 18:04 - 19:00)"
+   ],
+   "title": "音樂大秘寶：《Merry Christmas I Love U》、《對你我永不放棄 (相約等你在X'MAS)》｜EDM Friday Mix：Canto Christmas Mix"
+  },
+  {
    "date": "2026-12-24",
    "id": "1147889",
    "parts": [
@@ -181,5 +191,5 @@
    "title": "Paul Kwan訪問 ︳「關關難過關立過」︳因為拍新歌MV而發現自己鍾意大自然~"
   }
  ],
- "fetchedAt": "2026-12-25"
+ "fetchedAt": "2026-12-26"
 }
