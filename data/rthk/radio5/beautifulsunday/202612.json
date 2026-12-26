@@ -1,6 +1,11 @@
 {
  "episodes": [
   {
+   "date": "2026-12-27",
+   "id": "1148412",
+   "title": "Beautiful Sunday（與第二台聯播）"
+  },
+  {
    "date": "2026-12-20",
    "id": "1146953",
    "parts": [
@@ -25,5 +30,5 @@
    "title": "Beautiful Sunday（與第二台聯播）"
   }
  ],
- "fetchedAt": "2026-12-26"
+ "fetchedAt": "2026-12-27"
 }

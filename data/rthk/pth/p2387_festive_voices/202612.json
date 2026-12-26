@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-26",
+   "id": "1128023",
+   "parts": [
+    "足本 Full (HKT 22:05 - 23:00)"
+   ],
+   "title": "Epi 13 : How Ethnic Minorities Celebrate Chinese New Year / 少數族裔的中國新年"
+  },
+  {
    "date": "2026-12-19",
    "id": "1128022",
    "parts": [
@@ -25,5 +33,5 @@
    "title": "Epi 10 : How Indian Sikhs Celebrate Baisakhi / 印度錫克教新年"
   }
  ],
- "fetchedAt": "2026-12-26"
+ "fetchedAt": "2026-12-27"
 }
