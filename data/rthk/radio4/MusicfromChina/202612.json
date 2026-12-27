@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-27",
+   "id": "1148402",
+   "parts": [
+    "足本 Full (HKT 08:05 - 09:00)"
+   ],
+   "title": "Music from China 樂在神州"
+  },
+  {
    "date": "2026-12-20",
    "id": "1146944",
    "parts": [
@@ -25,5 +33,5 @@
    "title": "Music from China 樂在神州"
   }
  ],
- "fetchedAt": "2026-12-27"
+ "fetchedAt": "2026-12-28"
 }

@@ -1,6 +1,17 @@
 {
  "episodes": [
   {
+   "date": "2026-12-27",
+   "id": "1147266",
+   "parts": [
+    "足本 Full (HKT 14:05 - 17:00)",
+    "第一部份 Part 1 (HKT 14:05 - 15:00)",
+    "第二部份 Part 2 (HKT 15:00 - 16:00)",
+    "第三部份 Part 3 (HKT 16:00 - 17:00)"
+   ],
+   "title": "Johann Strauss, Jr.: Die Fledermaus, 小約翰．史特勞斯：蝙蝠"
+  },
+  {
    "date": "2026-12-20",
    "id": "1145179",
    "parts": [
@@ -34,5 +45,5 @@
    "title": "Mussorgsky: Boris Godunov 穆索斯基：鮑里斯 · 戈杜諾夫"
   }
  ],
- "fetchedAt": "2026-12-27"
+ "fetchedAt": "2026-12-28"
 }

@@ -1,6 +1,11 @@
 {
  "episodes": [
   {
+   "date": "2026-12-27",
+   "id": "1148404",
+   "title": "A New Christmas 不一樣的聖誕"
+  },
+  {
    "date": "2026-12-20",
    "id": "1146946",
    "parts": [
@@ -25,5 +30,5 @@
    "title": "A New Christmas 不一樣的聖誕"
   }
  ],
- "fetchedAt": "2026-12-27"
+ "fetchedAt": "2026-12-28"
 }

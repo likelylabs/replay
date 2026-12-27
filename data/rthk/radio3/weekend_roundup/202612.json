@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-27",
+   "id": "1148394",
+   "parts": [
+    "足本 Full (HKT 18:00 - 18:20)"
+   ],
+   "title": "Weekend Roundup"
+  },
+  {
    "date": "2026-12-26",
    "id": "1148279",
    "parts": [
@@ -57,5 +65,5 @@
    "title": "Weekend Roundup"
   }
  ],
- "fetchedAt": "2026-12-27"
+ "fetchedAt": "2026-12-28"
 }

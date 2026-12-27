@@ -1,6 +1,11 @@
 {
  "episodes": [
   {
+   "date": "2026-12-27",
+   "id": "1148424",
+   "title": "Halo Jakarta! Hello Hong Kong!"
+  },
+  {
    "date": "2026-12-20",
    "id": "1146965",
    "parts": [
@@ -25,5 +30,5 @@
    "title": "Halo Jakarta! Hello Hong Kong! Ep144 ：印尼社區發展志願者Mami Koga - 永續農場如何改變生活"
   }
  ],
- "fetchedAt": "2026-12-27"
+ "fetchedAt": "2026-12-28"
 }

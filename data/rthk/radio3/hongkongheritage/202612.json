@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-27",
+   "id": "1148395",
+   "parts": [
+    "足本 Full (HKT 18:15 - 18:50)"
+   ],
+   "title": "Hong Kong Heritage"
+  },
+  {
    "date": "2026-12-26",
    "id": "1148274",
    "parts": [
@@ -57,5 +65,5 @@
    "title": "Hong Kong Heritage (repeat) – Graham Earnshaw on Isabella Bird"
   }
  ],
- "fetchedAt": "2026-12-27"
+ "fetchedAt": "2026-12-28"
 }
