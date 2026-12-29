@@ -1,6 +1,17 @@
 {
  "episodes": [
   {
+   "date": "2026-12-28",
+   "id": "1148545",
+   "parts": [
+    "足本 Full (HKT 09:05 - 10:00)",
+    "UK PM Andy Burnham plans to abolish House of Lords",
+    "Stalagmite DNA acts as timekeeper",
+    "Study finds societal progress doesn’t always improve living standards"
+   ],
+   "title": "UK PM Andy Burnham plans to abolish House of Lords / Stalagmite DNA acts as timekeeper / Study finds societal progress doesn’t always improve living standards"
+  },
+  {
    "date": "2026-12-25",
    "id": "1148138",
    "parts": [
@@ -218,5 +229,5 @@
    "title": "US new tariffs / CityU study on fructose and cancer / EdUHK develops health coach mobile app"
   }
  ],
- "fetchedAt": "2026-12-28"
+ "fetchedAt": "2026-12-29"
 }

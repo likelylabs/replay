@@ -1,6 +1,52 @@
 {
  "episodes": [
   {
+   "date": "2026-12-29",
+   "id": "1148789",
+   "parts": [
+    "足本 Full (HKT 06:30 - 08:00)",
+    "第一部份 Part 1 (HKT 06:30 - 07:00)",
+    "第二部份 Part 2 (HKT 07:00 - 08:00)",
+    "China condemns US strike on Cuba",
+    "Talent visa for SARs expanded to whole country",
+    "Three unis to be eligible under top-talent scheme",
+    "HK Port auto clearance to speed up HZMB crossings",
+    "HK ready for New Year's Eve border surge: CS",
+    "Traffic on some roads closed for New Year's fireworks",
+    "NPC pushes ahead with law draft on AI",
+    "'There will never be another like Clint Eastwood'",
+    "'Po Pin Chau no-show ban showing desired effect'",
+    "Japan-bound HK travellers brace for wintery conditions",
+    "'Tech advances can lead to drop in human height'",
+    "Scientists learn much from stalagmites 'time capsules'",
+    "Singapore prosecutors file charges against Megaspeed",
+    "HK's Wong earns Australian Open main draw place"
+   ],
+   "title": "Tuesday"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "1148543",
+   "parts": [
+    "足本 Full (HKT 06:30 - 08:00)",
+    "第一部份 Part 1 (HKT 06:30 - 07:00)",
+    "第二部份 Part 2 (HKT 07:00 - 08:00)",
+    "China completes trade barrier probes into US actions",
+    "Flu outbreak may last till CNY, says expert",
+    "Bottom-line mentality to cope with uncertainties: FS",
+    "'IP key to cultural, creative and tourism development'",
+    "Chilly Christmas as HK sees third cold spell of year",
+    "'More effort to enhance recycling in Hong Kong'",
+    "Industrial firm profits up 14.8pc in first 11 months",
+    "Caritas rolls out Cantonese AI hotline for the young",
+    "CD music making a comeback",
+    "Saicic declares victory in Serbia election",
+    "Dire warning over this season's El Nino effect",
+    "United out of bottom three after win over Palace"
+   ],
+   "title": "Monday"
+  },
+  {
    "date": "2026-12-24",
    "id": "1147896",
    "parts": [
@@ -461,5 +507,5 @@
    "title": "Tuesday"
   }
  ],
- "fetchedAt": "2026-12-28"
+ "fetchedAt": "2026-12-29"
 }

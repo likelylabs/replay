@@ -1,6 +1,27 @@
 {
  "episodes": [
   {
+   "date": "2026-12-29",
+   "id": "1148464",
+   "parts": [
+    "足本 Full (HKT 08:05 - 10:00)",
+    "第一部份 Part 1 (HKT 08:05 - 09:00)",
+    "第二部份 Part 2 (HKT 09:05 - 10:00)"
+   ],
+   "title": "First Notes 由聆開始 / Under Cover: Beneath the layered quotations, which romantic symphony is holding it all together?"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "1148461",
+   "parts": [
+    "足本 Full (HKT 08:05 - 10:00)",
+    "第一部份 Part 1 (HKT 08:05 - 09:00)",
+    "第二部份 Part 2 (HKT 09:05 - 10:00)",
+    "First Notes Focus: Inside the Operas of Saariaho and Langer"
+   ],
+   "title": "First Notes 由聆開始 / First Notes Focus: Inside the Operas of Saariaho and Langer"
+  },
+  {
    "date": "2026-12-25",
    "id": "1148148",
    "parts": [
@@ -124,7 +145,7 @@
     "足本 Full (HKT 08:05 - 10:00)",
     "第一部份 Part 1 (HKT 08:05 - 09:00)",
     "第二部份 Part 2 (HKT 09:05 - 10:00)",
-    "First Notes 由聆開始 / Under Cover: Which two 18-th century legends get caught in Alfred Schnittke's 20th-century funhouse mirror?"
+    "Under Cover: Which two 18-th century legends get caught in Alfred Schnittke's 20th-century funhouse mirror?"
    ],
    "title": "First Notes 由聆開始 / Under Cover: Which two 18-th century legends get caught in Alfred Schnittke's 20th-century funhouse mirror?"
   },
@@ -200,5 +221,5 @@
    "title": "First Notes 由聆開始"
   }
  ],
- "fetchedAt": "2026-12-28"
+ "fetchedAt": "2026-12-29"
 }
