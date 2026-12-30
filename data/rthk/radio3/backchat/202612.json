@@ -1,6 +1,18 @@
 {
  "episodes": [
   {
+   "date": "2026-12-29",
+   "id": "1148791",
+   "parts": [
+    "足本 Full (HKT 09:05 - 10:00)",
+    "West Kowloon-Tai Kok Tsui walkway opens",
+    "Chinese cuisine added to Unesco intangible culture list",
+    "Survey finds schoolchildren's happiness hits new high",
+    "Hollywood icon Clint Eastwood dies at 96"
+   ],
+   "title": "West Kowloon-Tai Kok Tsui walkway opens / Chinese cuisine added to Unesco intangible culture list / Survey finds schoolchildren's happiness hits new high / Hollywood icon Clint Eastwood dies at 96"
+  },
+  {
    "date": "2026-12-28",
    "id": "1148545",
    "parts": [
@@ -229,5 +241,5 @@
    "title": "US new tariffs / CityU study on fructose and cancer / EdUHK develops health coach mobile app"
   }
  ],
- "fetchedAt": "2026-12-29"
+ "fetchedAt": "2026-12-30"
 }
