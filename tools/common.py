@@ -39,7 +39,7 @@ RTHK_CHANNELS = {
     "radio3": {"name_zh": "第三台", "name_en": "Radio 3"},
     "radio4": {"name_zh": "第四台", "name_en": "Radio 4"},
     "radio5": {"name_zh": "第五台", "name_en": "Radio 5"},
-    "pth":    {"name_zh": "普通話台", "name_en": "Putonghua Channel"},
+    "pth":    {"name_zh": "普通話台", "name_en": "Mandarin Channel"},
 }
 # Derived stream template (REPLAY §2.3). The catalog stores the template, not
 # per-episode URLs; the app fills {channel},{slug},{date}.
