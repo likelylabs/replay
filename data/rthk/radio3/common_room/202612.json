@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-30",
+   "id": "1149010",
+   "parts": [
+    "足本 Full (HKT 21:05 - 22:00)"
+   ],
+   "title": "Power Up Your English 4.0 Finale - \"Back to the drawing board\""
+  },
+  {
    "date": "2026-12-29",
    "id": "1148799",
    "parts": [
@@ -169,5 +177,5 @@
    "title": "Special Open Space - “We Write ‧ We Sing” Music Competition"
   }
  ],
- "fetchedAt": "2026-12-30"
+ "fetchedAt": "2026-12-31"
 }

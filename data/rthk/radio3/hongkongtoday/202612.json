@@ -1,14 +1,42 @@
 {
  "episodes": [
   {
-   "date": "2026-12-30",
-   "id": "1149000",
+   "date": "2026-12-31",
+   "id": "1149210",
    "parts": [
     "足本 Full (HKT 06:30 - 08:00)",
     "第一部份 Part 1 (HKT 06:30 - 07:00)",
     "第二部份 Part 2 (HKT 07:00 - 08:00)"
    ],
    "title": "Hong Kong Today"
+  },
+  {
+   "date": "2026-12-30",
+   "id": "1149000",
+   "parts": [
+    "足本 Full (HKT 06:30 - 08:00)",
+    "第一部份 Part 1 (HKT 06:30 - 07:00)",
+    "第二部份 Part 2 (HKT 07:00 - 08:00)",
+    "China condemns US strike on Cuba at UN",
+    "Foreign Minister Wang Yi pledges support for Cuba",
+    "Wang Yi says 2026 is a landmark year for China-US ties",
+    "Company director arrested over Sha Tin slope collapse",
+    "Queen Mary Hospital lifts repaired, service restored",
+    "Queen Mary Hospital set to fly high in patient care",
+    "QMH helipad to speed up the transfer of patients",
+    "Hong Kong home prices fall again, rents hit record",
+    "Quantum chip network goes online to aid in cyber fight",
+    "'New Kowloon waterfront walkway to improve over time'",
+    "Harbourfront body chief highlights balance in meeting needs",
+    "Motorists hail auto-clearance scheme at HZMB",
+    "New committee 'a milestone for university town growth'",
+    "Streetwise call for e-commerce as citywide sweep looms",
+    "Fresh UNESCO accolade for Chinese cuisine",
+    "StanChart restores online services after latest outage",
+    "Democrats plan to summon top tech chiefs",
+    "City held at Everton as Leeds thump Hull"
+   ],
+   "title": "Wednesday"
   },
   {
    "date": "2026-12-29",
@@ -517,5 +545,5 @@
    "title": "Tuesday"
   }
  ],
- "fetchedAt": "2026-12-30"
+ "fetchedAt": "2026-12-31"
 }

@@ -3,6 +3,12 @@
   {
    "date": "2026-12-30",
    "id": "1149001",
+   "parts": [
+    "足本 Full (HKT 08:03 - 09:00)",
+    "Business and Market Discussion",
+    "Your Money",
+    "View on the Payments Sector"
+   ],
    "title": "Money Talk"
   },
   {
@@ -234,5 +240,5 @@
    "title": "Money Talk"
   }
  ],
- "fetchedAt": "2026-12-30"
+ "fetchedAt": "2026-12-31"
 }

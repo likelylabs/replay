@@ -1,14 +1,24 @@
 {
  "episodes": [
   {
-   "date": "2026-12-29",
-   "id": "1148782",
+   "date": "2026-12-30",
+   "id": "1148993",
    "parts": [
     "足本 Full (HKT 17:04 - 19:00)",
     "第一部份 Part 1 (HKT 17:04 - 18:00)",
     "第二部份 Part 2 (HKT 18:04 - 19:00)"
    ],
-   "title": "Hazie the Weirdo訪問 ︳「Hazie the Weirdo re mi fa so」︳"
+   "title": "SoDun歌學院 SoDun Exam (SDE)︳Jean Sir盤點2026 SDE大數據！"
+  },
+  {
+   "date": "2026-12-29",
+   "id": "1148782",
+   "parts": [
+    "足本 Full (HKT 17:00 - 19:00)",
+    "第一部份 Part 1 (HKT 17:04 - 18:00)",
+    "第二部份 Part 2 (HKT 18:04 - 19:00)"
+   ],
+   "title": "Hazie the Weirdo訪問 ︳「Hazie the Weirdo re mi fa so」︳邊做邊學孕育出專輯《Through The Haze》~"
   },
   {
    "date": "2026-12-28",
@@ -211,5 +221,5 @@
    "title": "Paul Kwan訪問 ︳「關關難過關立過」︳因為拍新歌MV而發現自己鍾意大自然~"
   }
  ],
- "fetchedAt": "2026-12-30"
+ "fetchedAt": "2026-12-31"
 }
