@@ -1,6 +1,16 @@
 {
  "episodes": [
   {
+   "date": "2026-12-31",
+   "id": "1149217",
+   "parts": [
+    "足本 Full (HKT 17:05 - 18:00)",
+    "Business and Markets Discussion",
+    "Hanwei Wu - Energy Markets in 2026"
+   ],
+   "title": "The Close"
+  },
+  {
    "date": "2026-12-30",
    "id": "1149007",
    "parts": [
@@ -228,5 +238,5 @@
    "title": "The Close"
   }
  ],
- "fetchedAt": "2026-12-31"
+ "fetchedAt": "2027-01-01"
 }

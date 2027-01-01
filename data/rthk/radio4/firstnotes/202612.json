@@ -1,6 +1,18 @@
 {
  "episodes": [
   {
+   "date": "2026-12-31",
+   "id": "1149224",
+   "parts": [
+    "足本 Full (HKT 08:05 - 10:00)",
+    "第一部份 Part 1 (HKT 08:05 - 09:00)",
+    "第二部份 Part 2 (HKT 09:05 - 10:00)",
+    "Today's Playlist: Soft Landing",
+    "Coda to 2026"
+   ],
+   "title": "First Notes 由聆開始 / Today's Playlist: Soft Landing / Coda to 2026"
+  },
+  {
    "date": "2026-12-30",
    "id": "1149014",
    "parts": [
@@ -233,5 +245,5 @@
    "title": "First Notes 由聆開始"
   }
  ],
- "fetchedAt": "2026-12-31"
+ "fetchedAt": "2027-01-01"
 }

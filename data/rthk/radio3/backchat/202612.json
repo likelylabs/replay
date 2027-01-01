@@ -1,6 +1,17 @@
 {
  "episodes": [
   {
+   "date": "2026-12-31",
+   "id": "1149212",
+   "parts": [
+    "足本 Full (HKT 09:05 - 10:00)",
+    "Waste disposal drops for fourth consecutive years",
+    "CUHK's bacterial evolution study",
+    "US launched military strikes on Cuba"
+   ],
+   "title": "Waste disposal drops for fourth consecutive years / CUHK's bacterial evolution study / US launched military strikes on Cuba"
+  },
+  {
    "date": "2026-12-30",
    "id": "1149002",
    "parts": [
@@ -253,5 +264,5 @@
    "title": "US new tariffs / CityU study on fructose and cancer / EdUHK develops health coach mobile app"
   }
  ],
- "fetchedAt": "2026-12-31"
+ "fetchedAt": "2027-01-01"
 }

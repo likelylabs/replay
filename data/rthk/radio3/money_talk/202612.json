@@ -1,6 +1,17 @@
 {
  "episodes": [
   {
+   "date": "2026-12-31",
+   "id": "1149211",
+   "parts": [
+    "足本 Full (HKT 08:03 - 09:00)",
+    "Business and Market Discussion",
+    "Your Money",
+    "View from the US"
+   ],
+   "title": "Money Talk"
+  },
+  {
    "date": "2026-12-30",
    "id": "1149001",
    "parts": [
@@ -240,5 +251,5 @@
    "title": "Money Talk"
   }
  ],
- "fetchedAt": "2026-12-31"
+ "fetchedAt": "2027-01-01"
 }

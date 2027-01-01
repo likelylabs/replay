@@ -1,6 +1,17 @@
 {
  "episodes": [
   {
+   "date": "2026-12-31",
+   "id": "1149213",
+   "parts": [
+    "足本 Full (HKT 10:05 - 12:00)",
+    "第一部份 Part 1 (HKT 10:05 - 11:00)",
+    "第二部份 Part 2 (HKT 11:05 - 12:00)",
+    "Paul Roth - Australian singer-songwriter"
+   ],
+   "title": "Paul Roth - Australian singer-songwriter / The Bright Side"
+  },
+  {
    "date": "2026-12-30",
    "id": "1149003",
    "parts": [
@@ -251,5 +262,5 @@
    "title": "Chris Wan Feng - All things art and culture in Hong Kong / Raphael Blet - The Bright Side"
   }
  ],
- "fetchedAt": "2026-12-31"
+ "fetchedAt": "2027-01-01"
 }

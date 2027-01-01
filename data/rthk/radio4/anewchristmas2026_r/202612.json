@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-31",
+   "id": "1149226",
+   "parts": [
+    "足本 Full (HKT 14:00 - 15:00)"
+   ],
+   "title": "A New Christmas (Repeat) 不一樣的聖誕（重播）"
+  },
+  {
    "date": "2026-12-24",
    "id": "1147911",
    "parts": [
@@ -25,5 +33,5 @@
    "title": "A New Christmas (Repeat) 不一樣的聖誕（重播）"
   }
  ],
- "fetchedAt": "2026-12-31"
+ "fetchedAt": "2027-01-01"
 }
