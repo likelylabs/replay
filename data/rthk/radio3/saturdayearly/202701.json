@@ -1,4 +1,14 @@
 {
- "episodes": [],
- "fetchedAt": "2027-01-01"
+ "episodes": [
+  {
+   "date": "2027-01-02",
+   "id": "1149691",
+   "parts": [
+    "第一部份 Part 1 (HKT 06:05 - 07:00)",
+    "第二部份 Part 2 (HKT 07:10 - 07:35)"
+   ],
+   "title": "Saturday Early"
+  }
+ ],
+ "fetchedAt": "2027-01-02"
 }

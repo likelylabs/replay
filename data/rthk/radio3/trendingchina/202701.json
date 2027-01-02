@@ -1,4 +1,10 @@
 {
- "episodes": [],
- "fetchedAt": "2027-01-01"
+ "episodes": [
+  {
+   "date": "2027-01-02",
+   "id": "1149694",
+   "title": "Trending China"
+  }
+ ],
+ "fetchedAt": "2027-01-02"
 }

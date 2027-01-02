@@ -1,4 +1,13 @@
 {
- "episodes": [],
- "fetchedAt": "2027-01-01"
+ "episodes": [
+  {
+   "date": "2027-01-01",
+   "id": "1149556",
+   "parts": [
+    "足本 Full (HKT 12:05 - 13:00)"
+   ],
+   "title": "U秀幫 -U秀插班生：Katy，Czarky，椰椰，RY - 《愛是免費的，但見面另算》"
+  }
+ ],
+ "fetchedAt": "2027-01-02"
 }
